@@ -28,7 +28,7 @@ eigenen Pixelwert tippt, sollte sich fragen, warum.
 
 ## 6.4 Zurückhaltungs-Regeln
 
-- **Jedes Stilmittel braucht einen Grund** *(2026-12-09)*: Animation,
+- **Jedes Stilmittel braucht einen Grund**: Animation,
   Verlauf, Glas, Badge, Icon und Zierzeile stehen nur, wenn sie dem
   Leser etwas zeigen: wo er ist, was wichtig ist, was sich geändert
   hat oder was er als Nächstes tun kann. Prüffrage: Was versteht der

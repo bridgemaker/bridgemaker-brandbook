@@ -17,7 +17,7 @@ Versand-PDF erzeugt — die Canvas-HTML selbst geht nie an Kunden.
   Canvas-Einzeldatei, generiert via `build-canvas-template.js` aus
   Template + tokens + Stage-Skript (Wortmarken als Daten-URIs;
   Fonts per Google-Link, gedeckt durch die interne Canvas-Ausnahme
-  vom 20.07.2026). Nach Kanon-Änderungen an Template oder tokens
+ ). Nach Kanon-Änderungen an Template oder tokens
   neu generieren, nie von Hand editieren.
 - `bm-copywriting/` — Skill „B—M Copywriting": `SKILL.md`
   (Workflow und harte Verbote) plus

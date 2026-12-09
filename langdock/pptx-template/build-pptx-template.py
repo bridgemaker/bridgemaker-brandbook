@@ -140,7 +140,7 @@ ALIGN = {'center': PP_ALIGN.CENTER, 'right': PP_ALIGN.RIGHT, 'end': PP_ALIGN.RIG
 # Meta-Zeilen (Kopfzeile, Fußzeile, Eyebrows, Seitenzahl) bekommen
 # Designbreite statt Mustertext-Maß: Die vermessene Box ist exakt so
 # breit wie der Beispieltext — ein längerer echter Kapiteltitel bricht
-# darin drei-, vierzeilig um (Befund Kollegen-Test 22.07.).
+# darin drei-, vierzeilig um.
 META_MIN_W = {'head': 560, 'eyebrow': 520, 'foot': 460, 'pagenum': 64}
 
 def prep_content(t):
@@ -316,7 +316,7 @@ for i, s in enumerate(geo['slides']):
                 if part['align'] in ALIGN: p.alignment = ALIGN[part['align']]
                 # Zeilenabstand = vermessene HTML-Zeilenhöhe; ohne sie
                 # rendert PowerPoint seinen Default und der Text sitzt
-                # in jeder mehrzeiligen Box falsch (Befund 23.07.).
+                # in jeder mehrzeiligen Box falsch.
                 if part.get('lh'):
                     p.line_spacing = Pt(round(part['lh'] * 2 / 3, 1))
                 if pi == 0 and part['gap']:

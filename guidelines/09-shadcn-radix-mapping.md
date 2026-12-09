@@ -160,7 +160,7 @@ shadcn-Komponenten sehen gleich aus.
 - **Funktional statt dekorativ:** Icons geben Orientierung (ein Icon
   pro Karte, Aspekt oder Navigationspunkt), nie als Zeilenschmuck
   vor jedem Bullet, nie als Bildersatz.
-- **Kein Emoji in der Oberfläche** *(2026-12-09)*: nicht in Buttons,
+- **Kein Emoji in der Oberfläche**: nicht in Buttons,
   Navigation, Labels, Überschriften oder als Bullet. Braucht eine
   Aktion ein Zeichen, ist es ein Lucide-Icon.
 - **Größen:** 24px Standard, 18–22px in Zeilen und Navigation,
@@ -190,9 +190,6 @@ Jedes Produkt-UI führt die fertigen Icons, keine selbst gebauten
   nötig.
 
 ## 9.10 Dashboard-Basics
-
-*(2026-07-24: Befunde aus dem ersten Mitarbeiter-Dashboard, das mit
-dem Style Guide gebaut wurde.)*
 
 1. **Header-Haarlinie beziffert:** Beim Scrollen trennt
    `border-charcoal/10` (`rgba(28,28,30,0.10)`; dunkle Sektionen
@@ -285,7 +282,7 @@ schwebt.
 
 ## 9.13 UI-Texte
 
-*(2026-12-09)* Texte in der Oberfläche benennen die Sache und die
+Texte in der Oberfläche benennen die Sache und die
 Aktion in den Worten der Person, die das Tool bedient. Der Tone of
 Voice gilt auch hier ([`08-voice.md`](08-voice.md), besonders
 §3.1.13).

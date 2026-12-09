@@ -25,7 +25,7 @@ Jede Content-Sektion folgt demselben Skelett, von oben nach unten:
 Nicht jede Sektion braucht alle fünf — aber die Reihenfolge dreht sich
 nie.
 
-### Eyebrow nur, wenn sie orientiert *(2026-12-09)*
+### Eyebrow nur, wenn sie orientiert
 
 Die Eyebrow ist kein Pflichtteil. Sie steht nur dort, wo sie dem Leser
 etwas sagt, das die Headline nicht sagt: zu welcher Einheit, Kategorie
@@ -128,11 +128,11 @@ der Flächenrhythmus gliedert die Seite, nicht Trennlinien allein.
 Kleine Pills (~24px). **Farblogik (Stand Website): Tint-Hintergrund +
 Deep-Textfarbe** — `purple-tint`+`deep-plum`, `teal-tint`+`deep-teal`,
 `rose-tint`+`deep-berry`. Die frühere Mono-Micro-Variante für technische
-Labels ist gestrichen *(Website, 2026-07-16)* — auch technische Labels
+Labels ist gestrichen — auch technische Labels
 laufen in Inter (`type-caption`/`type-micro`). Mehr als 3 Badges in
 einem View sind meist ein Layout-Problem.
 
-**Badge-Vokabular** *(Nordstern-Review, 2026-07-17)* — eine Bedeutung =
+**Badge-Vokabular** — eine Bedeutung =
 eine Gestalt, dokumentweit konsistent:
 
 1. **Semantik-Badge** („Quick-Win", „Neu"): Tint-Hintergrund +
@@ -154,7 +154,7 @@ Fläche, Text in `--charcoal`, optional ein Punkt in der Base-Farbe.
 Nie Base-Text auf eigener Tint (Kontrast). Wann welche Stufe:
 [`02-colors.md`](02-colors.md) §2.8.
 
-**Status nur bei Abweichung** *(2026-12-09)*: Ein Status-Badge zeigt
+**Status nur bei Abweichung**: Ein Status-Badge zeigt
 einen Zustand, der vom Normalfall abweicht oder sich gerade ändert
 („Getrennt", „Fehler", „Synchronisiert, noch 3 Einträge"). Was immer
 gilt, bekommt kein Badge: kein „Aktiv", „Live", „Verifiziert" oder
@@ -199,7 +199,7 @@ Heroes und Cover-Slides.
   Vor der Weitergabe wird das Asset besorgt oder die Stelle ohne
   Bild gebaut. `deck-lint`, `artefakt-lint` und `deck-pack`
   prüfen das.
-- **Informationsgrafiken sind kein Bild-Asset** *(2026-07-17)*:
+- **Informationsgrafiken sind kein Bild-Asset**:
   Diagramme, Timelines, Prozess-Schaubilder und Charts aus der
   Marken-Formensprache (Linien, Kreise, Typografie, Familienfarben,
   Lucide-Icons) werden IMMER gebaut — als erster Draft, der
@@ -281,7 +281,7 @@ Die folgenden Regeln gelten für beide Wege.
   Headline die dritte Zeile aus, wird redigiert, nicht geschrumpft.
   Umbruch nach Sinn. Gedankenstriche sind in Decks tabu, im
   Fließtext wie in Headlines.
-- **Kopf- und Fußzeile als System** *(2026-07-17)*: Kopfzeile = das
+- **Kopf- und Fußzeile als System**: Kopfzeile = das
   Kapitel-Label „NN / Kapitel" links (Eyebrow, neutral). Fußzeile =
   Wortmarke + Kunde, Partner oder Projekt links, Seitenzahl rechts.
   Beide auf jeder Slide außer den Moment-Slides Cover, Zitat und
@@ -308,7 +308,7 @@ Die folgenden Regeln gelten für beide Wege.
   Sand und Stone sind auf Off-White Ton-in-Ton und brauchen die
   Inset-Haarlinie von `card-clean`. Karten umschließen ihren Inhalt
   eng; Reihen gleicher Rolle mit gemeinsamer Unterkante.
-  **Tönung braucht Bedeutung** *(2026-07-17)*: Dieselbe Surface
+  **Tönung braucht Bedeutung**: Dieselbe Surface
   darf sich wiederholen. Unterschiedliche Tönungen, wenn der
   Unterschied etwas sagt (Identität, Kategorie, Rolle), z. B. eine
   Tönung je Haus in einem Partner-Deck oder eine je Angebot.
@@ -342,7 +342,7 @@ Die folgenden Regeln gelten für beide Wege.
   Im Entwurf markiert der gestreifte Platzhalter ein fehlendes Bild;
   vor der Weitergabe ist er ersetzt (§7.7). Neue Bildwelten (KI-Bilder, Stock, Illustrationen)
   brauchen weiter die CD-Freigabe (§7.7).
-- **Grafiken bauen, nicht ankündigen** *(2026-07-17)*: Wo ein
+- **Grafiken bauen, nicht ankündigen**: Wo ein
   Diagramm, eine Karte, eine Timeline oder ein Schaubild hilft, wird
   es gebaut, als erster Draft, der gemeinsam iteriert wird (§7.11).
 - **Icons:** nur Lucide, Strich 1.5 (`09 §9.8`), einfarbig in
@@ -357,7 +357,7 @@ Die folgenden Regeln gelten für beide Wege.
   direkter Anrede, fast leer; Ansprechpartner klein als Textzeilen
   (Name, Rolle, **verifizierte** E-Mail). Wortmarke auf Cover und
   Schluss.
-- **Voice — Redigat ist Pflicht** *(2026-07-17)*: Gelieferte
+- **Voice — Redigat ist Pflicht**: Gelieferte
   Inhalte werden aktiv in Bridgemaker-Sprache redigiert (`08-voice.md`);
   Aussage und Struktur bleiben, die Sprache wird unsere. Du/ihr,
   Headlines ohne Schlusspunkt, keine Meta- oder Prozesssätze, kein
@@ -447,8 +447,7 @@ skaliert verlustfrei).
   `templates/deck-topo-konturen.js` (cover/schluss); bei mehreren
   Trennern Seed = Basis + Kapitelnummer.
 - **Fonts lokal:** Inter und JetBrains Mono aus
-  `assets/fonts/`; Icons als inline-SVG aus `assets/icons/lucide/` (der Google-Fonts-Link ist hier tabu,
-  *2026-07-17*). Ausnahme *2026-07-20*: rein interne Entwürfe in
+  `assets/fonts/`; Icons als inline-SVG aus `assets/icons/lucide/` (der Google-Fonts-Link ist hier tabu). Ausnahme: rein interne Entwürfe in
   Firmen-Tools ohne Dateizugriff (z. B. Langdock-Canvas) dürfen
   Inter per Google-Link laden. Keine Animationen, kein
   kasane-drift, keine Hover-Effekte.
@@ -508,7 +507,7 @@ Validiert am Bookazine v1 (Druck: Pinguin Druck Berlin, 2026).
 - **Schrift:** Display-Grade laufen im Print in **Inter Display**
   (`--font-display`-Override im Print-Layer; Ausnahme-Regel in
   Kapitel 03 §3.1). Body/UI bleiben Inter. Mono nur noch für echte
-  Code-Darstellung *(seit 2026-07-16; Platzhalter seit 2026-10-30 in Inter)* —
+  Code-Darstellung —
   Folio, Running Header und TOC-Kapitelnummern laufen in Inter.
   Hinweis: Bookazine v1 wurde noch mit Mono-Folio validiert; die
   Inter-Folios sind beim nächsten Druck zu prüfen.
@@ -551,7 +550,7 @@ verwendet werden soll.
 
 ## 7.11 Charts & Diagramme
 
-*(Neu 2026-07-17, Nordstern-Review. Referenz:
+*(Referenz:
 `assets/referenz/website-2026-07/was-wir-bauen-06-chart-direktbeschriftung.png`.)*
 
 **Ein Chart ist eine Aussage, keine Ausstattung.**
@@ -589,7 +588,7 @@ verwendet werden soll.
    etwas?"). Gefragt wird nach **Inhalt**, nie nach Form (die steht
    im Kanon) — und danach wird in jedem Fall gebaut (§7.7:
    Informationsgrafiken sind kein Bild-Asset).
-9. **Konstruieren statt zeichnen** *(2026-07-17)*: Erst die
+9. **Konstruieren statt zeichnen**: Erst die
    Invarianten benennen — Mittelachsen, Äquidistanz, gleiche
    Lücken, Pitch —, dann die Koordinaten daraus BERECHNEN.
    Ausrichtung entsteht übers Koordinatensystem, nie durch

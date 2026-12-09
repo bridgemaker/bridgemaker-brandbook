@@ -54,7 +54,7 @@ etwas sagt (Identität, Kategorie, Rolle); verboten ist die
 Schachbrett-Alternanz zweier Tönungen und jeder Farbwechsel als
 Deko-Rhythmus.
 
-### Erst die Frage: Braucht der Inhalt eine Karte? *(2026-12-09)*
+### Erst die Frage: Braucht der Inhalt eine Karte?
 
 Eine Karte ist ein Behälter für eine eigenständige Einheit: etwas, das
 man anklickt, vergleicht oder einzeln herausgreift (ein Case, ein

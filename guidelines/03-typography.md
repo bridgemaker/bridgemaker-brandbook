@@ -5,8 +5,7 @@
 - **Inter** für alles — auch Display-Größen (`--font-display` zeigt auf
   Inter; die Website lädt kein separates „Inter Display" —
   *ersetzt die v1-Regel „Inter Display oberhalb 24px"*).
-- **JetBrains Mono** ausschließlich für **echte Code-Darstellung**
-  *(Website, 2026-07-16 — ersetzt „Code, Daten und technische Captions")*.
+- **JetBrains Mono** ausschließlich für **echte Code-Darstellung**.
   Für UI-Text ist Mono **verboten**: Eyebrows, Tag-Pills und Badges,
   KPI- und Dauer-Anzeigen, Meta-Zeilen, Nummerierungen („01/02/03"),
   Chart-Achsenbeschriftungen — alles läuft in Inter. Der Token
@@ -32,9 +31,7 @@ Fonts aus `assets/fonts/`:
 ```
 
 Der Google-Fonts-Link ist dort tabu, weil der Aufruf die IP des
-Betrachters an Google überträgt (DSGVO, LG München 2022; Beschluss
-*2026-07-17* — ersetzt die frühere Link-Empfehlung an dieser
-Stelle). Einzige Ausnahme: rein interne
+Betrachters an Google überträgt (DSGVO, LG München 2022). Einzige Ausnahme: rein interne
 Entwürfe in Firmen-Tools ohne Dateizugriff (z. B. Langdock-Canvas)
 dürfen Inter per Google-Fonts-Link laden; vor jeder Weitergabe
 gilt wieder die lokale bzw. eingebettete Variante (PDF oder
@@ -81,8 +78,8 @@ ersetzt die fixe px-Skala von v1.
   px-Tracking.
 - Nie positives Tracking auf Headlines — das liest sich wie PowerPoint
   von 2005. Einzige Ausnahme: `type-eyebrow` (+0.10em, Versalien —
-  angehoben von 0.08em am 2026-07-16 als optischer Ausgleich für die
-  schmalere Laufweite von Inter, seit Eyebrows nicht mehr in Mono laufen).
+  optischer Ausgleich für die
+  schmalere Laufweite von Inter).
 
 ## 3.4 Deutsch in Display-Größen
 

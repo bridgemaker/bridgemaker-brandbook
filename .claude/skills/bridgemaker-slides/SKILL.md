@@ -69,7 +69,7 @@ Decks lebendig. Fehlt eins, markiert im Entwurf ein Platzhalter die
 Stelle; vor der Abgabe wird es besorgt oder die Slide ohne Bild gebaut.
 
 Die Sprache erkennst du aus den Inhalten (Deutsch oder Englisch, nie
-mischen). **Konzept-Dokument als Input** *(NSTR, 2026-07-24)*: Die
+mischen). **Konzept-Dokument als Input**: Die
 Abschnitts-Thesen sind Slide-Kandidaten, die Reihenfolge ist der
 erste Storyline-Vorschlag. Zahlen nur mit der Belastbarkeit, die das
 Konzept ausweist. Anlass und Publikum stehen nie im Konzept: erfrage

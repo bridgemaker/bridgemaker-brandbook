@@ -143,7 +143,7 @@ Nichts weglassen, nichts umbauen. Der Kommentar in Zeile 2
   --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
   /* Mono ausschließlich für echte Code-Darstellung und Platzhalter-
      Captions — nie für UI-Text (Eyebrows, Badges, KPIs, Nummerierungen,
-     Meta-Zeilen, Chart-Achsen laufen in Inter). Stand Website 2026-07-16. */
+     Meta-Zeilen, Chart-Achsen laufen in Inter). */
   --font-mono: "JetBrains Mono", "Menlo", monospace;
   /* Display = Inter (kein separates Inter Display — v2-Entscheidung) */
   --font-display: var(--font-sans);
@@ -166,7 +166,7 @@ Nichts weglassen, nichts umbauen. Der Kommentar in Zeile 2
   --bm-soft-teal:     #7EC4BE;
   --bm-teal-tint:     #E0F2F0;
 
-  /* Sage als benannte Farbe gestrichen (2026-07-14) — Grüntöne existieren
+  /* Sage als benannte Farbe gestrichen — Grüntöne existieren
      nur noch als Bestandteile der Gradient-Rezepte und als surface-sage. */
 
   /* ---------- Status-Farben — nur für Bewertungen (guidelines/02 §2.8) ----------
@@ -484,9 +484,8 @@ a:not([class]):hover, a.bm-link:hover { text-decoration: underline; text-underli
    ⚠ NIE PUR ALS FLÄCHE: Das Rezept ist byte-identisch mit der
    Website (globals.css), aber pur erzeugt es Leuchtbälle — die
    Website nutzt es nur über das Anwendungsrezept darunter.
-   (Befund 2026-07-17, gelöst 2026-07-20 als Token-Paar:
-   .contact-cta-wash für Web, .bg-contact-cta-static für Decks
-   und Print.) */
+   (Token-Paar: .contact-cta-wash für Web,
+   .bg-contact-cta-static für Decks und Print.) */
 .bg-contact-cta {
   background:
     radial-gradient(ellipse 55% 65% at 24% 26%, rgba( 58,158,151,0.90) 0%, transparent 60%),

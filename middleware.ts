@@ -227,7 +227,7 @@ export default async function middleware(request: Request) {
 
   // Eine Adresse, ein Callback: *.vercel.app und Previews leiten
   // auf die Hauptdomain um, sonst endet der Login bei Google mit
-  // redirect_uri_mismatch (Fall 28.10.: alte Test-URL in Umlauf).
+  // redirect_uri_mismatch.
   if (url.hostname !== HOST && url.hostname !== 'localhost' && url.hostname !== '127.0.0.1') {
     return new Response(null, {
       status: 308,

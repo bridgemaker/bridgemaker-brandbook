@@ -13,7 +13,7 @@
 | **Akzent** | `--bm-berry` | `#B84A6F` | Tags, Hervorhebungen, sparsame Betonung |
 | **Sekundär** | `--bm-teal` | `#3A9E97` | Charts, Infografiken, Tech-Kontexte |
 
-**Sage ist gestrichen** (Entscheidung 2026-07-14): keine benannte Marken-
+**Sage ist gestrichen**: keine benannte Marken-
 oder Chart-Farbe mehr. Grüntöne existieren nur noch als namenlose
 Bestandteile der Gradient-Rezepte und als `surface-sage`-Fläche (beides
 live auf der Website). Eine neue Chart-/Zusatzfarbe ist noch nicht
@@ -107,8 +107,7 @@ Inset-Haarlinie, die in die Karten-Rezepte eingebacken ist
 
 ## 2.8 Status-Farben — Funktionsfarben für Bewertungen
 
-*(Website, 2026-09-09; erster Einsatz: Ampel der Dimensions-Scores im
-Commercial-Readiness-Scan.)* Die Marken-Triade kann Bewertungen nicht
+Die Marken-Triade kann Bewertungen nicht
 tragen: Teal und Berry standen bislang für „erfüllt" und „nicht erfüllt",
 für Zwischenstufen fehlte alles. Deshalb gibt es vier Status-Farben mit
 Tint, gedämpft, damit sie neben der Palette stehen können, ohne sie zu

@@ -82,8 +82,8 @@
   --pp-text-eyebrow:    500 8pt/12pt var(--font-sans);
   --pp-track-eyebrow:   0.12em;
 
-  /* Folio / Running header — Inter seit 2026-07-16 (Mono nur noch für
-     Code + Platzhalter-Captions; Bookazine v1 lief noch mit Mono-Folio) */
+  /* Folio / Running header — Inter (Mono nur noch für
+     Code + Platzhalter-Captions) */
   --pp-text-folio:      500 9pt/14pt var(--font-sans);
 
   /* KPI-Zahl (große Stat-Werte in Tiles) */

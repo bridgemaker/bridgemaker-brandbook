@@ -13,11 +13,6 @@
    (2x-Screenshots der Slides mit Grafik-Regionen, aus denen der
    Build die Ausschnitte schneidet).
 
-   Neufassung 23.07.2026: Die erste
-   Fassung vermaß nur Text und Linien — Karten, Resultat-Band,
-   Device-Rahmen und alle SVG-Grafiken fehlten in der PPTX
-   komplett.
-
    Mechanik wie deck-lint.js: Mess-Skript wird in eine Temp-Kopie
    injiziert, Chrome --dump-dom liefert das Ergebnis als Base64.
 
@@ -58,8 +53,7 @@ window.addEventListener('load', () => setTimeout(() => {
     let zc = 0;                                      // DOM-Reihenfolge für Flächen/Grafiken
     /* Textmaß am TEXT, nicht am Container: Ein td/Band-Container
        bringt sein Padding mit — vermessen an der Box kleben die
-       Zeilen beim Zusammenlegen im Build aneinander (Tabellen-
-       Befund 23.07.). Range liefert das enge Rechteck der
+       Zeilen beim Zusammenlegen im Build aneinander. Range liefert das enge Rechteck der
        Textzeilen. */
     const union = (a, b) => {
       if (!a) return b; if (!b) return a;
@@ -291,10 +285,7 @@ try {
 
   /* ---- Moment-Hintergründe (bg-XX.png) --------------------
      Die Hintergründe der Moment-Slides (Cover, Trenner, Zitat,
-     Schluss) entstanden bis 22.07. ad hoc ohne Skript und
-     drifteten: Fußzeile/Seitenzahl eingebacken (Text-Doppelung
-     in PowerPoint), Grain-Layer fehlte (harte Gradient-Kanten
-     im Zitat), Template-Fixes vom 23./24.07. nicht drin. Jetzt reproduzierbar: Sektion isoliert rendern,
+     Schluss) entstehen reproduzierbar per Skript: Sektion isoliert rendern,
      ALLE Texte transparent + Wortmarken-IMGs ausgeblendet (beides
      zeichnet der Build als Textboxen/Bilder wieder drauf); Linien,
      Kasane, Grain und Topo-SVGs (explizite Stroke-Farben, kein

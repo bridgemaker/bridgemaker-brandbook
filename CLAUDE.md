@@ -32,7 +32,7 @@
    des Betrachters an Google; LG München 2022). Ausnahme: rein interne Entwürfe in Firmen-Tools ohne
    Dateizugriff (z. B. Langdock-Canvas) dürfen Inter per
    Google-Fonts-Link laden; dasselbe gilt für Slides-Artefakte in
-   claude.ai (2026-10-30) — Weitergabe trotzdem nur als PDF, PPTX
+   claude.ai — Weitergabe trotzdem nur als PDF, PPTX
    oder Versand-HTML mit eingebetteten Fonts. Keine
    anderen Fonts ohne Freigabe. Einzige Ausnahme: Print-Display-Grade
    laufen in **Inter Display** (Override im Print-Layer, s. Punkt
@@ -205,7 +205,7 @@ keine Box markieren.
 - Sektionen **`py-24`** (96px). Grid-Gutter 24px.
 - **Headlines und Leads `max-w-2xl`** — nie volle Breite.
 - Negativraum ist ein Marken-Asset. Im Zweifel: mehr.
-- **Jedes Stilmittel braucht einen Grund** *(2026-12-09)*: Animation,
+- **Jedes Stilmittel braucht einen Grund**: Animation,
   Verlauf, Glas, Badge, Icon, Zierzeile nur, wenn sie zeigen, wo der
   Leser ist, was wichtig ist, was sich geändert hat oder was er tun
   kann. „Sah sonst zu leer aus" ist kein Grund (`guidelines/06 §6.4`).
@@ -221,12 +221,12 @@ keine Box markieren.
 
 - **Sektions-Anatomie** (Reihenfolge fix): Eyebrow → Headline (h2) →
   Lead (body-l, `--mid`) → Inhalt → optional EIN CTA (verb-first-Label).
-- **Eyebrow nur, wenn sie orientiert** *(2026-12-09)*: Sie nennt
+- **Eyebrow nur, wenn sie orientiert**: Sie nennt
   Einheit, Kategorie oder Kapitel, die die Headline nicht nennt. Fehlt
   dem Leser nichts ohne sie, fliegt sie raus. Nie über jeder Headline,
   nie als Sektionstyp-Etikett, nie als Zierzeile mit Nummer oder
   Status (`guidelines/07 §7.1`).
-- **Karte nur für eigenständige Einheiten** *(2026-12-09)*:
+- **Karte nur für eigenständige Einheiten**:
   Case, Angebot, Person, Kennzahl. Erklärung, Abfolge und Argument
   gliedern Typo, Weißraum und Flächenwechsel. Kein
   Drei-gleiche-Karten-Reflex, nie dasselbe Karten-Grid in zwei
@@ -321,8 +321,7 @@ Satz mit Komma und „und" — das Middot-Zeichen kommt nirgends vor,
 Gedankenstriche sparsam (max. einer pro Absatz); aus Sicht des
 Lesers schreiben: seine Lage, seine Aufgabe, sein Ergebnis. Sätze,
 die nur unsere Struktur, Werkzeuge, Abläufe oder das Briefing
-erklären, umdrehen oder streichen (`08 §3.1.13`)
-*(2026-12-09)*.
+erklären, umdrehen oder streichen (`08 §3.1.13`).
 
 ## 9. Produkt-/App-UIs — shadcn/ui + Radix UI
 
@@ -360,10 +359,10 @@ Primitive-Basis und Bridgemaker-Theming
   Tönung; eingeklappt Gedankenstrich im schwarzen Kreis statt Wortmarke.
   Rezept `bm-sidenav` in tokens.css, React `AppShell` im
   Starter-Kit (`09 §9.12`).
-- **Status-Badges nur bei Abweichung** *(2026-12-09)*: kein „Aktiv",
+- **Status-Badges nur bei Abweichung**: kein „Aktiv",
   „Live", „Verifiziert" auf Dauerzuständen; Bewegung nur, solange
   wirklich ein Vorgang läuft; keine Schein-Telemetrie (`07 §7.6`).
-- **UI-Texte** *(2026-12-09)*: Bereiche heißen wie ihr Inhalt, das
+- **UI-Texte**: Bereiche heißen wie ihr Inhalt, das
   Button-Label trägt die Aussage (kein Erklärsatz daneben, keine
   Anweisung im deaktivierten Button), Zustand aus Sicht der Person,
   keine Begriffe aus Datenmodell oder Technik, kein Emoji in der
