@@ -92,9 +92,10 @@ Export direkt aus Langdock.
    (Bauregeln unten). Der Nutzer blättert in der Vorschau
    (Pfeiltasten). Bleibt sie leer: Browser-Tab neu laden — bekannte
    Eigenheit, kein Fehler im Deck; baue deswegen NIE das Deck um.
-3. **Abgabe:** HTML über den Download-Knopf sichern lassen und ans
-   Quality-Gate geben — dort wird maschinell
-   geprüft und das Versand-PDF erzeugt. Die Canvas-HTML geht nie
+3. **Abgabe:** HTML über den Download-Knopf sichern lassen und an
+   die Person geben, die das Deck freigibt: Projektleitung, Teamlead
+   oder Partner. Vor dem Versand läuft es durch das Quality-Gate,
+   dort wird maschinell geprüft und das Versand-PDF erzeugt. Die Canvas-HTML geht nie
    an Kunden: Sie lädt Schriften über einen internen Google-Link
    und ist nur fürs Entwerfen freigegeben.
 
