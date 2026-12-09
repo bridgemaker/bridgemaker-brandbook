@@ -28,6 +28,12 @@ eigenen Pixelwert tippt, sollte sich fragen, warum.
 
 ## 6.4 Zurückhaltungs-Regeln
 
+- **Jedes Stilmittel braucht einen Grund** *(2026-12-09)*: Animation,
+  Verlauf, Glas, Badge, Icon und Zierzeile stehen nur, wenn sie dem
+  Leser etwas zeigen: wo er ist, was wichtig ist, was sich geändert
+  hat oder was er als Nächstes tun kann. Prüffrage: Was versteht der
+  Leser schlechter, wenn das Element fehlt? Lautet die Antwort „es
+  sah sonst zu leer aus", fliegt es raus.
 - **Farbe ist rationiert** — das neutrale Fundament trägt die Seite;
   Markenfarbe erscheint in bewussten Momenten (siehe
   [`02-colors.md`](02-colors.md) §2.7).

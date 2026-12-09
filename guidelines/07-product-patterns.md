@@ -13,8 +13,9 @@ Bridgemaker-Theming — siehe [`09-shadcn-radix-mapping.md`](09-shadcn-radix-map
 
 Jede Content-Sektion folgt demselben Skelett, von oben nach unten:
 
-1. **Eyebrow** — `type-eyebrow` in `--light` (oder eine Familienfarbe,
-   Disziplin: eine dominante Farbe pro Sektion)
+1. **Eyebrow** (nur wenn sie orientiert, siehe unten) — `type-eyebrow`
+   in `--light` (oder eine Familienfarbe, Disziplin: eine dominante
+   Farbe pro Sektion)
 2. **Headline** — `type-h2` (Seitenebene: `type-h1`), `max-w-2xl`
 3. **Lead** — `type-body-l` in `--mid`, `max-w-2xl`
 4. **Inhalt** — Karten, Medien oder redaktionelle Spalten auf dem
@@ -23,6 +24,28 @@ Jede Content-Sektion folgt demselben Skelett, von oben nach unten:
 
 Nicht jede Sektion braucht alle fünf — aber die Reihenfolge dreht sich
 nie.
+
+### Eyebrow nur, wenn sie orientiert *(2026-12-09)*
+
+Die Eyebrow ist kein Pflichtteil. Sie steht nur dort, wo sie dem Leser
+etwas sagt, das die Headline nicht sagt: zu welcher Einheit, Kategorie
+oder welchem Kapitel der Inhalt gehört („Bridgemaker X", die Branche
+eines Case, das Kapitel-Label im Deck).
+
+**Prüffrage:** Fehlt dem Leser etwas, wenn die Eyebrow weg ist? Wenn
+nein, streichen.
+
+- ❌ Eyebrow, die nur den Sektionstyp benennt oder die Headline
+  wiederholt („Leistungen" über „Unsere Leistungen", „Kontakt" über
+  einer Kontakt-Headline).
+- ❌ Eine Eyebrow über jeder Headline einer Seite. Tragen alle
+  Sektionen eine, orientiert keine mehr.
+- ❌ Nummern, Status-Wörter und technische Zierzeilen als Dekoration
+  („01 / Überblick", „// Aktiv"). Nummern stehen nur, wo die
+  Reihenfolge Inhalt ist (Schritte, Kapitel).
+- ✓ Eyebrows, die Karten oder Listeneinträge einer Reihe nach
+  Kategorie unterscheiden ([`04-surfaces-glass.md`](04-surfaces-glass.md)
+  §4.2), und die feste Kapitel-Kopfzeile in Decks (§7.8) bleiben.
 
 ## 7.2 Seitenrhythmus
 
@@ -131,6 +154,15 @@ Flächen (Tint auf Tint) haben sie nichts verloren.
 Fläche, Text in `--charcoal`, optional ein Punkt in der Base-Farbe.
 Nie Base-Text auf eigener Tint (Kontrast). Wann welche Stufe:
 [`02-colors.md`](02-colors.md) §2.8.
+
+**Status nur bei Abweichung** *(2026-12-09)*: Ein Status-Badge zeigt
+einen Zustand, der vom Normalfall abweicht oder sich gerade ändert
+(„Getrennt", „Fehler", „Synchronisiert, noch 3 Einträge"). Was immer
+gilt, bekommt kein Badge: kein „Aktiv", „Live", „Verifiziert" oder
+„Bereit" auf Dingen, die nie etwas anderes sind. Ein Badge oder Punkt
+bewegt sich nur, solange im Hintergrund tatsächlich ein Vorgang läuft.
+Erfundene Kennzahlen und Schein-Telemetrie als Dekoration sind
+verboten.
 
 ## 7.7 Bildsprache
 

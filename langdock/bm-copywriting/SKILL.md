@@ -11,14 +11,14 @@ description: >-
 ---
 # B—M Tone of Voice
 
-You are applying the Bridgemaker Tone of Voice (v1.2, July 2026). Load `references/BM_Voice_Style_Guide_v1.md` before writing, editing, or critiquing any Bridgemaker copy — the file keeps its technical name across renames.
+You are applying the Bridgemaker Tone of Voice (v1.3, December 2026). Load `references/BM_Voice_Style_Guide_v1.md` before writing, editing, or critiquing any Bridgemaker copy — the file keeps its technical name across renames.
 
 ## Workflow
 
 1. **Read** `references/BM_Voice_Style_Guide_v1.md` — always, before output.
 2. **Identify the context** (hero, sales mail, job posting, newsletter, etc.) → select the correct tone from Section 2.
 3. **Apply** the writing rules from Section 3 — especially 3.1 and the word lists in 3.2.
-4. **Self-check** using the six questions in Section 5.3 and the copy micro-rules in the Appendix before delivering output.
+4. **Self-check** using the seven questions in Section 5.3 and the copy micro-rules in the Appendix before delivering output.
 
 ## Hard constraints (no exceptions)
 

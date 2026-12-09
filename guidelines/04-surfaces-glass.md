@@ -54,6 +54,32 @@ etwas sagt (Identität, Kategorie, Rolle); verboten ist die
 Schachbrett-Alternanz zweier Tönungen und jeder Farbwechsel als
 Deko-Rhythmus.
 
+### Erst die Frage: Braucht der Inhalt eine Karte? *(2026-12-09)*
+
+Eine Karte ist ein Behälter für eine eigenständige Einheit: etwas, das
+man anklickt, vergleicht oder einzeln herausgreift (ein Case, ein
+Angebot, eine Person, eine Kennzahl mit Kontext). Fließender Inhalt,
+also eine Erklärung, eine Abfolge oder ein Argument, wird über
+Typografie, Weißraum und Flächenwechsel gegliedert
+([`06-layout.md`](06-layout.md) §6.4,
+[`07-product-patterns.md`](07-product-patterns.md) §7.2).
+
+**Prüffrage vor jedem Grid:** Fällt der Inhalt ohne Rahmen und Fläche
+auseinander? Wenn nein: Spalten, Liste oder redaktioneller Absatz.
+
+- ❌ Drei oder vier gleich gebaute Karten (Motiv, Titel, zwei Zeilen)
+  als Standardantwort auf jede Aufzählung. Gleichförmige Karten sind
+  richtig, wenn die Einheiten wirklich gleichrangig und einzeln
+  greifbar sind; als Reflex sind sie Füllmaterial.
+- ❌ Dasselbe Karten-Grid in zwei Sektionen hintereinander. Die
+  nächste Sektion wechselt die Form (redaktionelle Spalten, Liste,
+  Medium, Zahl).
+- ❌ Karte in Karte. Innerhalb einer Karte gliedern Abstand und
+  Haarlinie.
+- **Rang zeigt sich im Platz:** Ist eine Einheit wichtiger als die
+  anderen, bekommt sie mehr Fläche im Layout. Gleich große Kacheln
+  behaupten Gleichrang.
+
 ### Hervorhebung — vier Stufen, sonst nichts
 
 *(Nils, 2026-10-08)* Eine Karte wird hervorgehoben, indem sie eine

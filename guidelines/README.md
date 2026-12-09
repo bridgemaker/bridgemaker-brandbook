@@ -18,7 +18,7 @@ ausdrücklich.
 | [05-motion](05-motion.md) | Motion-Rationierung, Dauern/Easings, Kasane-Drift, Hover-Konventionen, Reveals |
 | [06-layout](06-layout.md) | 8px-Raster, Container, Textbreiten, Zurückhaltungs-Regeln, eine Stufe Luft, Randabstand |
 | [07-product-patterns](07-product-patterns.md) | Sektions-Anatomie, Seitenrhythmus, Komponenten, Bildsprache, Decks, Print, Ventures |
-| [08-voice](08-voice.md) | Bridgemaker Tone of Voice v1.2 (wortgleich) + Copy-Mikroregeln |
+| [08-voice](08-voice.md) | Bridgemaker Tone of Voice v1.3 (wortgleich) + Copy-Mikroregeln |
 | [09-shadcn-radix-mapping](09-shadcn-radix-mapping.md) | shadcn/ui + Radix UI mit Bridgemaker-Theming für Produkt-/App-UIs |
 
 Werte (Farben, Größen, Radien, Schatten, Rezepte) leben in

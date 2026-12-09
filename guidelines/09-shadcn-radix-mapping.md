@@ -161,6 +161,9 @@ shadcn-Komponenten sehen gleich aus.
 - **Funktional statt dekorativ:** Icons geben Orientierung (ein Icon
   pro Karte, Aspekt oder Navigationspunkt), nie als Zeilenschmuck
   vor jedem Bullet, nie als Bildersatz.
+- **Kein Emoji in der Oberfläche** *(2026-12-09)*: nicht in Buttons,
+  Navigation, Labels, Überschriften oder als Bullet. Braucht eine
+  Aktion ein Zeichen, ist es ein Lucide-Icon.
 - **Größen:** 24px Standard, 18–22px in Zeilen und Navigation,
   32px als Akzent in Karten.
 - **Laden:** In React `lucide-react` (`<LayoutDashboard />`). In
@@ -281,3 +284,26 @@ schwebt.
   horizontal scrollbar; Unterpunkte und „Bald"-Einträge entfallen.
 - **Dunkle Variante** (wie in den 1Q-Dashboards) gibt es noch nicht;
   sie wird gebaut, wenn ein Tool sie braucht.
+
+## 9.13 UI-Texte
+
+*(2026-12-09)* Texte in der Oberfläche benennen die Sache und die
+Aktion in den Worten der Person, die das Tool bedient. Der Tone of
+Voice gilt auch hier ([`08-voice.md`](08-voice.md), besonders
+§3.1.13).
+
+- **Seiten und Bereiche heißen wie ihr Inhalt:** „Projekte", „Offene
+  Aufgaben". Keine Begrüßungszeilen, Slogans oder Motivationssätze
+  über Arbeitsflächen.
+- **Das Label trägt die Aussage:** Ein Button sagt, was passiert.
+  Braucht er einen Erklärsatz daneben, ist das Label falsch gewählt.
+  Ein Hinweis, der nur das Label wiederholt, entfällt.
+- **Deaktivierte Buttons behalten ihr Label.** Was fehlt, steht als
+  Hinweis am fehlenden Feld oder an der Auswahl, nie als Anweisung
+  im Button („Einträge auswählen").
+- **Zustand aus Sicht der Person:** Was sie jetzt tun kann oder wann
+  etwas fertig ist, statt des Zustands im System („Wir melden uns bis
+  Freitag" statt „Anfrage in der Warteschlange").
+- **Keine Begriffe aus Datenmodell, Technik oder Briefing:**
+  Feldnamen, Statuswerte, Tool- und Architektur-Hinweise bleiben
+  draußen, außer die Person braucht sie für ihre Entscheidung.

@@ -206,6 +206,10 @@ keine Box markieren.
 - Sektionen **`py-24`** (96px). Grid-Gutter 24px.
 - **Headlines und Leads `max-w-2xl`** — nie volle Breite.
 - Negativraum ist ein Marken-Asset. Im Zweifel: mehr.
+- **Jedes Stilmittel braucht einen Grund** *(2026-12-09)*: Animation,
+  Verlauf, Glas, Badge, Icon, Zierzeile nur, wenn sie zeigen, wo der
+  Leser ist, was wichtig ist, was sich geändert hat oder was er tun
+  kann. „Sah sonst zu leer aus" ist kein Grund (`guidelines/06 §6.4`).
 - **Eine Stufe Luft:** Abstände eine Stufe größer als UI-Kit-Defaults
   (Raster 4→8→12→16→24→32→40→48); was zusammengehört (Label/Feld),
   bleibt eng (`guidelines/06 §6.5`) *(Nils, 2026-10-30)*.
@@ -218,6 +222,16 @@ keine Box markieren.
 
 - **Sektions-Anatomie** (Reihenfolge fix): Eyebrow → Headline (h2) →
   Lead (body-l, `--mid`) → Inhalt → optional EIN CTA (verb-first-Label).
+- **Eyebrow nur, wenn sie orientiert** *(2026-12-09)*: Sie nennt
+  Einheit, Kategorie oder Kapitel, die die Headline nicht nennt. Fehlt
+  dem Leser nichts ohne sie, fliegt sie raus. Nie über jeder Headline,
+  nie als Sektionstyp-Etikett, nie als Zierzeile mit Nummer oder
+  Status (`guidelines/07 §7.1`).
+- **Karte nur für eigenständige Einheiten** *(2026-12-09)*:
+  Case, Angebot, Person, Kennzahl. Erklärung, Abfolge und Argument
+  gliedern Typo, Weißraum und Flächenwechsel. Kein
+  Drei-gleiche-Karten-Reflex, nie dasselbe Karten-Grid in zwei
+  Sektionen hintereinander, nie Karte in Karte (`guidelines/04 §4.2`).
 - **Buttons:** Pill; Primär = Charcoal→Deep-Plum-Hover; Größen
   36/44/48/52px. Labels verb-first („Jetzt starten"), nie „Hier
   klicken"/„Absenden" nackt.
@@ -297,7 +311,7 @@ keine Box markieren.
 ## 8. Texte
 
 Vor jeder Textarbeit `guidelines/08-voice.md` (Bridgemaker Tone of
-Voice v1.2, verbindlich). Kurzfassung der härtesten Regeln: Per Du / „you";
+Voice v1.3, verbindlich). Kurzfassung der härtesten Regeln: Per Du / „you";
 aktive Verben, kein Konjunktiv; konkret vor abstrakt; belastbare
 Zahlen oder keine; Schmuck-Adjektive raus; max. ein Reframe
 („nicht X, sondern Y") pro Text; ein Stilbruch pro Text; verbotene
@@ -305,7 +319,11 @@ Phrasen (leverage, unlock, next-gen, game-changer, 🚀 …) tabu;
 Headlines ohne Schlusspunkt, sentence-case, keine Ausrufezeichen
 außerhalb expliziter UI-Bestätigungen; Aufzählungen als normaler
 Satz mit Komma und „und" — das Middot-Zeichen kommt nirgends vor,
-Gedankenstriche sparsam (max. einer pro Absatz).
+Gedankenstriche sparsam (max. einer pro Absatz); aus Sicht des
+Lesers schreiben: seine Lage, seine Aufgabe, sein Ergebnis. Sätze,
+die nur unsere Struktur, Werkzeuge, Abläufe oder das Briefing
+erklären, umdrehen oder streichen (`08 §3.1.13`)
+*(2026-12-09)*.
 
 ## 9. Produkt-/App-UIs — shadcn/ui + Radix UI
 
@@ -344,6 +362,14 @@ Primitive-Basis und Bridgemaker-Theming
   Tönung; eingeklappt Gedankenstrich im schwarzen Kreis statt Wortmarke.
   Rezept `bm-sidenav` in tokens.css, React `AppShell` im
   Starter-Kit (`09 §9.12`).
+- **Status-Badges nur bei Abweichung** *(2026-12-09)*: kein „Aktiv",
+  „Live", „Verifiziert" auf Dauerzuständen; Bewegung nur, solange
+  wirklich ein Vorgang läuft; keine Schein-Telemetrie (`07 §7.6`).
+- **UI-Texte** *(2026-12-09)*: Bereiche heißen wie ihr Inhalt, das
+  Button-Label trägt die Aussage (kein Erklärsatz daneben, keine
+  Anweisung im deaktivierten Button), Zustand aus Sicht der Person,
+  keine Begriffe aus Datenmodell oder Technik, kein Emoji in der
+  Oberfläche (`09 §9.8`, `§9.13`).
 - **Produkt-Projekte entstehen NIE in diesem Repo:**
   `node templates/new-app.js <ordner> --projekt "Name"` legt den
   Projektordner außerhalb an — Brandbook live als `brand/`
@@ -367,7 +393,8 @@ rohes Purple auf Dunkel ❌ drei Markenfarben gleichgewichtet ❌
 Schachbrett-Alternanz zweier Tönungen ❌ Kasane als Tapete oder hinter
 Fließtext ❌ ad-hoc-Typografie ❌ dekorative Illustrationen erfinden ❌
 (konstruierte Informationsgrafiken sind Pflicht, kein Verstoß)
-Emoji als Bildersatz/in Headlines ❌ AI slop
+Emoji als Bildersatz/in Headlines ❌ Eyebrow als Deko ❌
+Karten-Grid als Reflex ❌ Text, der uns erklärt statt den Leser ❌ AI slop
 (Bild wie Text) ❌ Ton oder Headlines improvisieren ❌.
 
 ## 11. Wann stoppen und fragen

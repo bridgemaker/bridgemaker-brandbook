@@ -1,7 +1,7 @@
 # 08 — Tone of Voice
 
 > Dieses Kapitel trägt den freigegebenen **Bridgemaker Tone of Voice
-> v1.2** wortgleich (inhaltliche Änderungen verlangen Leadership-Review;
+> v1.3** wortgleich (inhaltliche Änderungen verlangen Leadership-Review;
 > er ist auf Englisch verfasst und gilt für deutsche wie englische Texte),
 > gefolgt von den Copy-Mikroregeln im Anhang. Vor JEDER Textarbeit lesen.
 
@@ -9,7 +9,7 @@
 
 # Bridgemaker Tone of Voice
 
-**Version:** 1.2 — July 21, 2026
+**Version:** 1.3 — December 9, 2026
 **Scope:** All Bridgemaker external and internal text — website, decks, sales material, newsletters, blog, social, job postings. Both German and English.
 **Status:** Approved. Living document — updates require leadership review.
 
@@ -236,6 +236,10 @@ Exactly one deliberate stylistic exception per text is allowed: a three-word sta
 
 Enumerations are ordinary sentences with commas and "and" ("und") — never chains stitched together with the middot character. The middot does not appear in Bridgemaker text at all: not in running text, not in word lists, not in metadata lines. This applies internally as much as externally. Em dashes are rationed: at most one per paragraph, and never as a substitute for a list or a comma.
 
+### 3.1.13 Write from the reader's side
+
+Copy talks about the reader's situation, task, and result. It does not report how we are organised, how something was built, or what the brief said. When internal framing ends up in external text, that is context leakage. Typical cases: org-chart language (how our units and departments are split), tooling and process notes ("built with", "based on our framework"), wording lifted from a brief or strategy deck, and system states where the reader needs their next step (write "We'll reply by Friday", never "Your request is in the queue"). Test every sentence: does the reader need it to understand, decide, or act? If it only explains us, turn it around or cut it. Internal facts stay when they are the proof: "100 % owner-managed" answers a buyer's question about who decides.
+
 ## 3.2 Word lists
 
 ### 3.2.1 Protected domain language (allowed, expected, sometimes required)
@@ -405,7 +409,7 @@ In a specific engagement with a specific client, the client's context applies. I
 
 ## 5.3 Self-check before publishing
 
-Six questions every text must pass:
+Seven questions every text must pass:
 
 1. Does any sentence read like a consultant slide? → rewrite.
 2. Is there an adjective without substance? → cut.
@@ -413,6 +417,7 @@ Six questions every text must pass:
 4. Does "not X but Y" appear more than once? → reduce.
 5. Would the text be complete without the closing paragraph? → cut or rewrite the close.
 6. Would a Bridgemaker partner say this sentence in a board meeting? If no: rewrite.
+7. Does a sentence explain us (our structure, tools, process, or brief) where the reader needs their own situation or next step? → turn it around or cut.
 
 ## 5.4 Version history
 
@@ -421,6 +426,8 @@ Six questions every text must pass:
 **v1.1 — July 14, 2026** — Added 3.1.12 (enumerations flow as sentences: no middot chains anywhere, em dashes rationed) plus the matching copy micro-rules. Middots purged from all canon documents. Approved by Nils Sanders.
 
 **v1.2 — July 21, 2026** — Renamed: the guide is now titled "Bridgemaker Tone of Voice" (previously "Bridgemaker Voice & Style Guide"). No content changes. Approved by Nils Sanders.
+
+**v1.3 — December 9, 2026** — Added 3.1.13 (write from the reader's side: no context leakage) and the matching seventh self-check question.
 
 ---
 

@@ -107,7 +107,7 @@ function BbVoiceSection() {
       desc='„We are matter-of-fact, but know how to express our emotions. Calm and wise, yet fierce and brave. We go deep — but we are crystal clear."'>
 
       <div style={{ background: "#EDE3F5", borderRadius: 16, padding: "20px 28px", marginBottom: 40, font: "var(--text-small)", color: "#4A2D6B", lineHeight: 1.6 }}>
-        <strong>Verbindlich für jede Textarbeit:</strong> der Tone of Voice v1.2 —{" "}
+        <strong>Verbindlich für jede Textarbeit:</strong> der Tone of Voice v1.3 —{" "}
         <a href="../md.html?file=guidelines%2F08-voice.md" style={{ color: "#6B4A94", textDecoration: "underline", textUnderlineOffset: 3 }}>guidelines/08-voice.md</a>.
         Er trägt Tone-Level (Standard / Empathisch / Visionär), Wortlisten, verbotene Phrasen und die Selbst-Checks.
         Diese Sektion zeigt nur die Polaritäten und Dimensionen.
