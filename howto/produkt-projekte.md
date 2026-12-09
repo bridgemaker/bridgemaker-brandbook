@@ -8,8 +8,8 @@ aktuell hält — ein Befehl, einmalig:
 node templates/new-app.js ~/Projekte/mein-tool --projekt "Mein Tool"
 ```
 
-(ausgeführt im Brandbook-Ordner; den bekommst du einmalig von
-Nils oder aus GitHub)
+(ausgeführt im Brandbook-Ordner; den bekommst du einmalig aus
+GitHub)
 
 Das legt deinen Projektordner an — fertig eingerichtet:
 

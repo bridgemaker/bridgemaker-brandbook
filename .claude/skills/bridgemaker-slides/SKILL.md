@@ -10,7 +10,7 @@ Inhalte anfordern → Storyline und Rhythmus planen → pro Slide
 Argumentstruktur bestimmen → Texte redigieren → bauen (mit Bildern
 und Grafiken) → Lint und Sehpflicht → abgeben.**
 
-**Leitsatz** *(Nils, 2026-10-30)*: Die Regeln sind Leitplanken, keine
+**Leitsatz**: Die Regeln sind Leitplanken, keine
 Zwangsjacke. Ziel sind Decks, die gut aussehen und Spaß machen:
 sauber, dynamisch, freundlich. Wird eine Slide durch eine Regel
 dröge, ist die Regel falsch angewendet. Ein dröges Deck ist der

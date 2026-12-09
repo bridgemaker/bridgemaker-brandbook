@@ -15,8 +15,7 @@
      - Pflicht-Marker (BM-DECK-TEMPLATE) als Wasserzeichen — das
        Quality-Gate erkennt daran, ob wirklich aus dem Template
        gebaut wurde
-     - Fonts per Google-Link — erlaubt NUR intern (Ausnahme Nils,
-       2026-07-20); Weitergabe ausschließlich als PDF
+     - Fonts per Google-Link — erlaubt NUR intern; Weitergabe ausschließlich als PDF
 
    Nutzung (aus dem Repo-Root):
      node langdock/slide-writing/build-canvas-template.js
@@ -56,8 +55,7 @@ html = html.replace(
 /* 4. Fonts: lokale fonts.css -> Google-Fonts-Links (interne Ausnahme) */
 html = html.replace(
   /<!-- Fonts lokal aus dem Kit[\s\S]*?<link rel="stylesheet" href="\.\.\/assets\/fonts\/fonts\.css" \/>/,
-  `<!-- Fonts per Google-Link — NUR fürs interne Entwerfen erlaubt
-     (Ausnahme Nils, 2026-07-20). Weitergabe ausschließlich als
+  `<!-- Fonts per Google-Link — NUR fürs interne Entwerfen erlaubt. Weitergabe ausschließlich als
      PDF über das Quality-Gate, nie diese HTML. -->
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

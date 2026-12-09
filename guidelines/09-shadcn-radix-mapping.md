@@ -2,8 +2,7 @@
 
 Digitale Bridgemaker-Produkte (Apps, Tools, interne Software)
 entstehen auf **shadcn/ui** mit **Radix UI** als Primitive-Basis,
-gebrandet über ein explizites Bridgemaker-Token-Mapping
-*(Nils, 2026-10-30)*.
+gebrandet über ein explizites Bridgemaker-Token-Mapping.
 
 **Scope:** shadcn/ui gilt für Produkt-/App-UIs. Marketing-Oberflächen
 (Website, Landingpages, Decks) behalten das Bridgemaker-Handwerk aus
@@ -145,7 +144,7 @@ Animations-Bibliotheken für Komponenten-Zustände.
 ## 9.8 Icons
 
 **Lucide** ist die einzige Icon-Quelle, für Produkt-UIs, Decks,
-Brandbook und Website *(Nils, 2026-10-30 — ersetzt Material Symbols)*.
+Brandbook und Website.
 Ein Set für alles: Inhalts-Icons und die Glyphen in den
 shadcn-Komponenten sehen gleich aus.
 
@@ -155,7 +154,7 @@ shadcn-Komponenten sehen gleich aus.
   zweites Icon-Set.
 - **Einfarbig in der Textfarbe des Kontexts**: auf Hell
   `--charcoal`, auf Dunkel `--off-white`. Nie in Markenfarben und nie
-  mehrfarbige Icon-Reihen *(Nils, 2026-07-23: ein einzelnes farbiges
+  mehrfarbige Icon-Reihen *(ein einzelnes farbiges
   Icon in einer neutralen Reihe liest sich als Bedeutung, wo keine
   ist)*.
 - **Funktional statt dekorativ:** Icons geben Orientierung (ein Icon
@@ -248,8 +247,7 @@ dem Style Guide gebaut wurde.)*
 
 ## 9.12 Navigation interner Tools: Floating Sidebar
 
-*(Nils, 2026-10-30 — Grundlage: MarketingOS-Prototyp und die
-1Q-Dashboards)* Interne Tools mit mehreren Bereichen navigieren über
+Interne Tools mit mehreren Bereichen navigieren über
 eine **Floating Sidebar**: eine Glas-Insel, die links über dem Inhalt
 schwebt.
 

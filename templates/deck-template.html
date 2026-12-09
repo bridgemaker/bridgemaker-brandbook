@@ -125,7 +125,7 @@
      ---------------------------------------------------------- */
   /* Cover-Kopf: Logo-Brücke nur für Kundendecks — interne Decks
      setzen .cover-head-intern auf den Kopf-Container, dann bleibt
-     allein die Wortmarke (Nils, 2026-07-22). */
+     allein die Wortmarke. */
   .cover-head-intern .cover-bridge,
   .cover-head-intern .cover-client { display: none; }
 
@@ -264,8 +264,7 @@
   /* ---------- PATTERN: Principle-Zeile ----------
      Werte/Prinzipien/Aspekte mit Icon: Hairline oben, Titel LINKS,
      Icon rechtsbündig auf derselben Zeile, Copy darunter
-     (Nils, 2026-07-23 — ersetzt die frühere Website-Anordnung
-     Icon links/Titel rechts, Referenz karriere-01-principle-zeilen.png). */
+     (Referenz karriere-01-principle-zeilen.png). */
   .principle-grid {
     display: grid; grid-template-columns: 1fr 1fr;
     column-gap: var(--space-16); row-gap: var(--space-12);
@@ -316,7 +315,7 @@
   /* Agenda: Hairline-Zeilen, Inter-Ziffern (Mono existiert nicht
      mehr). Zeilen gleich hoch (min-height 96px) und vertikal
      zentriert — bei parallelen Spalten laufen die Hairlines so
-     konstant über beide Spalten (Nils, 2026-07-23). */
+     konstant über beide Spalten. */
   .agenda-grid {
     display: grid; grid-template-columns: 1fr 1fr;
     column-gap: var(--space-16); row-gap: 0;
@@ -328,7 +327,7 @@
   /* table-layout: fixed — Spalten folgen exakt den th-Breiten und
      stehen auf jeder Seite identisch. Das Auto-Layout des Browsers
      verteilt Spalten pro Slide nach Inhalt: Serien-Tabellen
-     springen dann beim Blättern (Nils, 2026-07-24). EINE th-Breite
+     springen dann beim Blättern. EINE th-Breite
      offen lassen (Rest-Spalte); Breiten am breitesten Inhalt der
      ganzen Serie bemessen. */
   .deck-table { width: 100%; border-collapse: collapse; table-layout: fixed; }
@@ -411,17 +410,16 @@
       <!-- Kopf: Logo-Brücke (Wortmarke, Linie, Kundenlogo) — nur für
            Kundendecks. Interne Decks: diesem Container zusätzlich
            class="cover-head-intern" geben, dann bleibt allein die
-           Wortmarke (Nils, 2026-07-22). -->
+           Wortmarke. -->
       <div class="cover-head" style="display: flex; align-items: center; width: 100%;">
         <img class="wordmark" src="../assets/logos/wordmark-white.svg" alt="Bridgemaker" style="flex-shrink: 0;" />
         <!-- Die Linie startet bei left -47.72px und überdeckt den
              Strich der Wortmarke deckungsgleich, sonst zeigt das
-             weicher gerenderte SVG eine Stufe (Nils, 2026-10-30).
+             weicher gerenderte SVG eine Stufe.
              Brücken-Container fest 24px hoch und zentriert wie die
              Wortmarke — NIE align-self: stretch: ein Kundenlogo
              über 24px streckt den Container sonst mit und hebt die
-             Linie vom Wortmarken-Strich ab (Nils, 2026-07-24;
-             deck-lint prüft Naht und Höhe). -->
+             Linie vom Wortmarken-Strich ab (deck-lint prüft Naht und Höhe). -->
         <div class="cover-bridge" style="flex: 1; align-self: center; height: 24px; position: relative;">
           <svg aria-hidden="true" style="position: absolute; left: -47.72px; top: 0; width: calc(100% + 47.72px); height: 24px; overflow: visible;"><rect x="0" y="10.96" width="100%" height="2.58" fill="#fff" /></svg>
         </div>
@@ -873,7 +871,7 @@
        Haarlinie) trennt sie vom Off-White-Grund. Karten aber nur,
        wenn die Punkte eine Bühne verdienen — ruhige zählbare
        Punkte (offene Fragen, Klärungen) laufen als nummerierte
-       Hairline-Zeilen in Agenda-Anatomie (Nils, 2026-07-23).
+       Hairline-Zeilen in Agenda-Anatomie.
        ======================================================== -->
   <section class="dslide" data-label="Nummerierte Objekt-Karten">
     <header class="slide-head"><span class="type-eyebrow">01 / Kapitel</span></header>
@@ -915,7 +913,7 @@
        Offene Hairline-Zeilen, kein Rahmen, keine Zebra-Streifen.
        Zielwerte in Deep-Plum (Werte-Spalte statt Chips).
        Max. 8 Zeilen pro Slide — sonst auf zwei Slides teilen.
-       SERIE über mehrere Slides (Nils, 2026-07-24): EINE
+       SERIE über mehrere Slides: EINE
        konstante, einzeilige Headline auf jeder Seite der Serie
        (kein „Fortsetzung"-Wechsel), identische th-Breiten auf
        allen Seiten (bemessen am breitesten Inhalt der Serie)
@@ -1012,8 +1010,7 @@
        Dunkle Stimmen-Fläche bg-stimme-teal (statisch) — Teal,
        damit die Stimme des Kunden ihre eigene Farbwelt hat und
        nicht dieselbe Purple-Geschichte erzählt wie der
-       Schluss-CTA (Beschluss Nils, 2026-07-24; vorher
-       bg-stimme-plum). Großes kursives Zitat, Attribution im
+       Schluss-CTA. Großes kursives Zitat, Attribution im
        Eyebrow-Stil. Ein Zitat pro Slide.
        Wie Cover und Schluss: KEINE Kopf- und Fußzeile.
        ======================================================== -->

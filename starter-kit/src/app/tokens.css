@@ -686,7 +686,7 @@ a:not([class]):hover, a.bm-link:hover { text-decoration: underline; text-underli
   padding: 0 var(--space-4);
   border: var(--border-subtle);
   border-radius: var(--radius-md);
-  background: transparent; /* Outline-only im Ruhezustand (Nils, 2026-07-14) */
+  background: transparent; /* Outline-only im Ruhezustand */
   font: 400 16px/1.6 var(--font-sans);
   color: var(--charcoal);
   transition: border-color var(--duration-fast) var(--ease-out),
@@ -694,9 +694,7 @@ a:not([class]):hover, a.bm-link:hover { text-decoration: underline; text-underli
               box-shadow var(--duration-fast) var(--ease-out);
 }
 .bm-textarea { height: auto; padding: 12px var(--space-4); min-height: 120px; }
-/* Select: eigenes Chevron, IM Rezept erzwungen (Nils, 2026-07-24 —
-   ein Mitarbeiter-Dashboard zeigte das native Browser-Chevron hart
-   an der rechten Kante): appearance: none schaltet das native
+/* Select: eigenes Chevron, IM Rezept erzwungen: appearance: none schaltet das native
    Dreieck ab, das SVG-Chevron (Charcoal, 12×8) sitzt 16px vom
    Rand — symmetrisch zum linken Padding. */
 .bm-select {
@@ -722,7 +720,7 @@ a:not([class]):hover, a.bm-link:hover { text-decoration: underline; text-underli
    Icons — Lucide, einzige Icon-Quelle (guidelines/09 §9.8)
    React: lucide-react. Statisch: SVG aus assets/icons/lucide/
    inline einsetzen (stroke="currentColor" erbt die Textfarbe).
-   Strichstärke überall 1.5 (Nils, 2026-10-30).
+   Strichstärke überall 1.5.
    ============================================================ */
 svg.lucide, .lucide { stroke-width: 1.5; }
 .bm-icon { display: inline-flex; flex: none; width: 24px; height: 24px; color: inherit; vertical-align: middle; }
@@ -780,7 +778,7 @@ svg.lucide, .lucide { stroke-width: 1.5; }
 
 /* Marke: ausgeklappt Wortmarke (20px), eingeklappt der Gedankenstrich
    im schwarzen Kreis — passt zur Pill-Säule und zum App-Icon (B—M im
-   Kreis); das B—M selbst ist bei 32px unlesbar (Nils, 2026-10-30). */
+   Kreis); das B—M selbst ist bei 32px unlesbar. */
 .bm-sidenav-brand {
   display: flex; align-items: center;
   height: 48px; padding: 0 var(--space-3);

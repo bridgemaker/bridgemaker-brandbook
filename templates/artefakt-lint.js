@@ -7,7 +7,7 @@
    project/slides/<id>.html), rendert die Slides auf der
    1920×1080-Bühne in Headless Chrome und prüft:
    - Textgrößen: max. fünf pro Slide (drei Basisgrößen plus bis
-     zu zwei Auszeichnungen; Nils, 2026-10-30)
+     zu zwei Auszeichnungen)
    - Kopfzone: Headline max. zwei Zeilen, ohne Schlusspunkt und
      Gedankenstrich, auf jeder Content-Slide an derselben Höhe
    - Fußzeile: Content-Slides tragen eine gepinnte Zeile bei
@@ -15,7 +15,7 @@
    - Sperrzone: kein Inhalt unterhalb von y = 920px
    - Farben: nur Token-Hexwerte und Kasane-rgba() aus tokens.css
    - Farbige Kanten an Boxen: einseitige farbige Border oder
-     farbiger Rahmen (Nils, 08.10.)
+     farbiger Rahmen
    - Zeichen: kein Middot, kein Gedankenstrich im Slide-Text
 
    Nutzung — erst das Artefakt lesen (Artifact read, paths:

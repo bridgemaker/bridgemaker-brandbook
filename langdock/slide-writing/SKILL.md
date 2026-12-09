@@ -61,7 +61,7 @@ das Denken davor ist auf beiden identisch.
 Template gestartet, produzierst du KEINE Folien — auch keine
 „erstmal groben". Sag stattdessen: „Stopp — ohne das B—M-Template
 wird das kein Bridgemaker-Deck. Wähle beim Start ‚Template
-verwenden' → B—M Deck (oder frag Nils, falls du es nicht siehst),
+verwenden' → B—M Deck (oder frag im Team nach, falls du es nicht siehst),
 dann bauen wir." Generische Folien ohne Template sind kein
 Zwischenstand, sie sind der Fehler, den dieses System verhindert.
 
@@ -93,7 +93,7 @@ Export direkt aus Langdock.
    (Pfeiltasten). Bleibt sie leer: Browser-Tab neu laden — bekannte
    Eigenheit, kein Fehler im Deck; baue deswegen NIE das Deck um.
 3. **Abgabe:** HTML über den Download-Knopf sichern lassen und ans
-   Quality-Gate geben (aktuell: Nils) — dort wird maschinell
+   Quality-Gate geben — dort wird maschinell
    geprüft und das Versand-PDF erzeugt. Die Canvas-HTML geht nie
    an Kunden: Sie lädt Schriften über einen internen Google-Link
    und ist nur fürs Entwerfen freigegeben.

@@ -13,7 +13,7 @@
    (2x-Screenshots der Slides mit Grafik-Regionen, aus denen der
    Build die Ausschnitte schneidet).
 
-   Neufassung 23.07.2026 nach Nils' PowerPoint-Befund: Die erste
+   Neufassung 23.07.2026: Die erste
    Fassung vermaß nur Text und Linien — Karten, Resultat-Band,
    Device-Rahmen und alle SVG-Grafiken fehlten in der PPTX
    komplett.
@@ -113,8 +113,7 @@ window.addEventListener('load', () => setTimeout(() => {
       let txt = ownText(el);
       /* Icon-Glyphen (Material Symbols) sind Ligatur-Text — als
          Klartext „arrow_forward" in der PPTX wären sie ein Fehler.
-         Statt sie nur zu leeren (so fehlten sie in der PPTX komplett,
-         Befund Nils 24.07.), werden sie Grafik-Region: der Build
+         Statt sie nur zu leeren (so fehlten sie in der PPTX komplett), werden sie Grafik-Region: der Build
          schneidet sie als Bildausschnitt aus dem Slide-Screenshot. */
       if (/Material Symbols/i.test(cs.fontFamily)) {
         if (!s.moment && rl.w >= 8 && rl.h >= 8) s.pix.push({ ...rl, kind: 'icon', z: zc++ });
@@ -164,8 +163,7 @@ window.addEventListener('load', () => setTimeout(() => {
       /* Hairlines: flache/schmale gefüllte Divs ohne Text.
          NICHT auf Moment-Slides: dort trägt das Hintergrundbild
          (bg-XX.png) alle Linien bereits — ein zusätzliches Shape
-         zeichnet dieselbe Linie minimal versetzt doppelt (Befund
-         Nils 24.07., Cover-Brücke/Kapiteltrenner-Fußzeile). */
+         zeichnet dieselbe Linie minimal versetzt doppelt (Cover-Brücke/Kapiteltrenner-Fußzeile). */
       if (!txt && !s.moment && el.tagName === 'DIV') {
         const bgc = cs.backgroundColor;
         const flach = r.height * k <= 4 && r.width * k >= 40;
@@ -296,8 +294,7 @@ try {
      Schluss) entstanden bis 22.07. ad hoc ohne Skript und
      drifteten: Fußzeile/Seitenzahl eingebacken (Text-Doppelung
      in PowerPoint), Grain-Layer fehlte (harte Gradient-Kanten
-     im Zitat), Template-Fixes vom 23./24.07. nicht drin (Befund
-     Nils 24.07.). Jetzt reproduzierbar: Sektion isoliert rendern,
+     im Zitat), Template-Fixes vom 23./24.07. nicht drin. Jetzt reproduzierbar: Sektion isoliert rendern,
      ALLE Texte transparent + Wortmarken-IMGs ausgeblendet (beides
      zeichnet der Build als Textboxen/Bilder wieder drauf); Linien,
      Kasane, Grain und Topo-SVGs (explizite Stroke-Farben, kein

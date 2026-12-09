@@ -23,14 +23,13 @@
    im Wechsel (Weiß ↔ Off-White ↔ Surfaces), nie der Ganzseiten-Grund.
 3. **Inter für alles — Mono nur für echten Code.** JetBrains Mono ist
    ausschließlich für echte Code-Darstellung erlaubt (auch Platzhalter,
-   Hex-Werte und px-Angaben laufen in Inter, Nils 2026-10-30);
+   Hex-Werte und px-Angaben laufen in Inter);
    UI-Text (Eyebrows, Badges, KPIs, Nummerierungen, Meta-Zeilen,
    Chart-Achsen, Folios) läuft IMMER in Inter. In Next.js via
    `next/font`; statische Artefakte (Decks) laden die lokal
    gehosteten Fonts aus `assets/fonts/` — kein Google-Fonts-Aufruf
    in allem, was Dritte öffnen (DSGVO: der Aufruf überträgt die IP
-   des Betrachters an Google; LG München 2022). Ausnahme *(Nils,
-   2026-07-20)*: rein interne Entwürfe in Firmen-Tools ohne
+   des Betrachters an Google; LG München 2022). Ausnahme: rein interne Entwürfe in Firmen-Tools ohne
    Dateizugriff (z. B. Langdock-Canvas) dürfen Inter per
    Google-Fonts-Link laden; dasselbe gilt für Slides-Artefakte in
    claude.ai (2026-10-30) — Weitergabe trotzdem nur als PDF, PPTX
@@ -54,7 +53,7 @@
 10. **Keine einzelne farbige Kante — an keiner Seite.** Karten, Boxen,
    Callouts und Listen bekommen nie einen Farbstreifen oben, links,
    rechts oder unten. Hervorhebung läuft über Surfaces (Abschnitt 4,
-   „Hervorhebung"). *(Nils, 2026-10-08)*
+   „Hervorhebung").
 11. **Unklar? FRAGEN.** Markenkritisches nie improvisieren.
 
 ---
@@ -104,7 +103,7 @@
   (12px, Versalien, +0.10em — einzige positive Spationierung).
 - Negatives Tracking auf Headlines (fluide Stufen in `em`).
 - **Große KPIs und Ziffern immer Light (300)** — `type-stat`, Deck-Zahlen,
-  Karten-Nummern *(Nils, 2026-10-30)*.
+  Karten-Nummern.
 - Umlaute in Display-Headlines sind willkommen; lange Komposita brechen
   lassen (`overflow-wrap: break-word`), nicht schrumpfen.
 
@@ -147,7 +146,7 @@
   gestapelt neben der hohen Detail-Karte), statt dass sich die
   Nachbarn leer aufblähen.
 
-**Hervorhebung — vier Stufen, sonst nichts** *(Nils, 2026-10-08)*:
+**Hervorhebung — vier Stufen, sonst nichts**:
 
 | Stufe | Rezept | Wann |
 |---|---|---|
@@ -212,11 +211,11 @@ keine Box markieren.
   kann. „Sah sonst zu leer aus" ist kein Grund (`guidelines/06 §6.4`).
 - **Eine Stufe Luft:** Abstände eine Stufe größer als UI-Kit-Defaults
   (Raster 4→8→12→16→24→32→40→48); was zusammengehört (Label/Feld),
-  bleibt eng (`guidelines/06 §6.5`) *(Nils, 2026-10-30)*.
+  bleibt eng (`guidelines/06 §6.5`).
 - **Nichts klebt an einer Kante:** unten derselbe Innenabstand wie
   oben; Karten/Dialoge/Sheets min. 32px, Popover 24px; Scroll-Bereiche
   mit Padding innen; jede Ansicht bis ganz unten und bei 375px prüfen
-  (`guidelines/06 §6.6`) *(Nils, 2026-10-30)*.
+  (`guidelines/06 §6.6`).
 
 ## 7. Komponenten & Patterns
 
@@ -269,12 +268,12 @@ keine Box markieren.
   Bildwelt, fehlendes Logo) → im Entwurf gestreifter Platzhalter mit
   Caption in Inter. **Nach außen geht nie etwas mit Platzhalter**
   (gestreift oder „[ … ]“): vor der Weitergabe Asset besorgen oder
-  die Stelle ohne Bild bauen *(Nils, 2026-10-30)*. **Informationsgrafiken** — Diagramme, Timelines,
+  die Stelle ohne Bild bauen. **Informationsgrafiken** — Diagramme, Timelines,
   Prozess-Schaubilder, Charts aus der Marken-Formensprache (Linien,
   Kreise, Typo, Familienfarben, Lucide-Icons) — sind kein
   Bild-Asset: Sie werden IMMER gebaut, als erster Draft, der
   gemeinsam iteriert wird. Nie als Platzhalter mit Text-Idee ablegen.
-- **Decks** *(Nils, 2026-10-30)*: **Leitplanken, keine Zwangsjacke** —
+- **Decks**: **Leitplanken, keine Zwangsjacke** —
   Ziel sind Decks, die gut aussehen und Spaß machen; macht eine
   Regel eine Slide dröge, ist sie falsch angewendet. **Standard ist
   das Slides-Artefakt in claude.ai** mit dem Bridgemaker Design
@@ -329,7 +328,7 @@ erklären, umdrehen oder streichen (`08 §3.1.13`)
 
 Digitale Produkte bauen auf **shadcn/ui** mit **Radix UI** als
 Primitive-Basis und Bridgemaker-Theming
-(`guidelines/09-shadcn-radix-mapping.md`) *(Nils, 2026-10-30)*:
+(`guidelines/09-shadcn-radix-mapping.md`):
 
 - shadcn-Variablen **explizit auf Tokens mappen, NIE Preset oder
   Basisfarbe** (primary = bm-purple, background = off-white,
@@ -346,7 +345,7 @@ Primitive-Basis und Bridgemaker-Theming
   alles (Produkt-UIs, Decks, Brandbook, Website); einfarbig in der
   Textfarbe des Kontexts (hell: Charcoal), nie in Markenfarben.
   React `lucide-react`, statisch die SVGs aus `assets/icons/lucide/`
-  (`09 §9.8`) *(Nils, 2026-10-30)*.
+  (`09 §9.8`).
 - Radix liefert Verhalten, Fokus und A11y; Bridgemaker liefert Farbe,
   Typo, Shape, Abstände, Zurückhaltung. Keine zweite Bibliothek mit
   eigener Optik daneben (auch nicht Radix Themes).
@@ -356,8 +355,7 @@ Primitive-Basis und Bridgemaker-Theming
   übernimmt die Lücken (Dialoge, Menüs, Tabs, Popover, Slider,
   Switches …). Nach jedem `shadcn add` die Datei auf Typo, Abstände
   und Rahmen durchgehen (`09 §9.11`).
-- **Navigation interner Tools = Floating Sidebar** *(Nils,
-  2026-10-30)*: Glas-Insel links, einklappbar zur 68px-Pill-Säule
+- **Navigation interner Tools = Floating Sidebar**: Glas-Insel links, einklappbar zur 68px-Pill-Säule
   (⌘B), mobil als Leiste unten; schwarz-weiß, Auswahl als leise
   Tönung; eingeklappt Gedankenstrich im schwarzen Kreis statt Wortmarke.
   Rezept `bm-sidenav` in tokens.css, React `AppShell` im
@@ -377,7 +375,7 @@ Primitive-Basis und Bridgemaker-Theming
   den Kanon und meldet neue Regel-Commits als Vorschlag; ein
   PostToolUse-Hook (`templates/app-lint.js`) blockiert farbige
   Kanten an Boxen direkt beim Schreiben
-  *(Workflow Nils, 2026-07-24; Howto: `howto/produkt-projekte.md`)*.
+  (Howto: `howto/produkt-projekte.md`).
 
 ## 10. Do's & Don'ts
 

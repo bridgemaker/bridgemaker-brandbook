@@ -82,7 +82,7 @@ auseinander? Wenn nein: Spalten, Liste oder redaktioneller Absatz.
 
 ### Hervorhebung — vier Stufen, sonst nichts
 
-*(Nils, 2026-10-08)* Eine Karte wird hervorgehoben, indem sie eine
+Eine Karte wird hervorgehoben, indem sie eine
 Surface bekommt — nicht durch Rahmen oder Kanten.
 
 | Stufe | Rezept | Wirkung | Einsatz |

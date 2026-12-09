@@ -3,8 +3,7 @@
    Vercel Routing Middleware (läuft vor dem Cache, auf jedem
    Request, auch auf den *.vercel.app-Domains und Previews).
 
-   Login mit Google, nur für Konten von bridgemaker.com
-   (Wunsch Nils, 08.10.: Passwort gestrichen). Ablauf:
+   Login mit Google, nur für Konten von bridgemaker.com. Ablauf:
    /auth/login → Google (hd=bridgemaker.com) → /auth/callback
    tauscht den Code serverseitig gegen das ID-Token, prüft
    Aussteller, Client, Ablauf, verifizierte Mail UND die Domain

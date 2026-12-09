@@ -10,8 +10,7 @@
 # Laufweite, Hairline-Shapes, Wortmarken — und eingebetteten
 # Schriften (Inter, Inter Light, Inter SemiBold, JetBrains Mono
 # als TTF-Instanzen aus assets/fonts): PowerPoint substituiert
-# sonst auf Rechnern ohne Inter alles durch Calibri (Befund
-# Nils, 23.07.2026).
+# sonst auf Rechnern ohne Inter alles durch Calibri.
 #
 # Koordinaten: 1440x810 px = 13,333x7,5 Zoll -> 108 px/Zoll.
 # Schriftgrad: pt = px * 2/3. Laufweite: a:spc in 1/100 pt.
@@ -155,8 +154,7 @@ def prep_content(t):
 def widen_box(g, groups, s):
     """Textbox auf verfügbare Breite weiten. Die vermessene Box ist
     exakt so breit wie der Mustertext — PowerPoint bricht mit eigener
-    Textmetrik minimal früher und macht aus zwei Zeilen drei (Befund
-    Nils 24.07.: Cover-Titel, Kapiteltitel in der Fußzeile, unnötige
+    Textmetrik minimal früher und macht aus zwei Zeilen drei (Cover-Titel, Kapiteltitel in der Fußzeile, unnötige
     Headline-Umbrüche). Meta-Boxen bekommen mindestens Designbreite,
     Content-Boxen die volle verfügbare Breite. Grenzen: Nachbar-Texte
     und Grafiken derselben Zeile, die eigene Karte (innen), sonst der
@@ -302,7 +300,7 @@ for i, s in enumerate(geo['slides']):
             tf.auto_size = MSO_AUTO_SIZE.NONE
             # Mittig ankern: PowerPoints Zeilenbox weicht von Chromes
             # engem Text-Rechteck ab — top-verankert hing „[ Kundenlogo ]"
-            # sichtbar über der Brückenlinie (Befund Nils 24.07.).
+            # sichtbar über der Brückenlinie.
             tf.vertical_anchor = MSO_ANCHOR.MIDDLE
         else:
             tf.word_wrap = True

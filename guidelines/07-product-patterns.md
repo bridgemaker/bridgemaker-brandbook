@@ -89,14 +89,14 @@ der Flächenrhythmus gliedert die Seite, nicht Trennlinien allein.
 
 ## 7.4 Formulare
 
-- **Outline-only** *(Nils, 2026-07-14)*: Inputs sind reine
+- **Outline-only**: Inputs sind reine
   Umriss-Felder — Ruhezustand transparent auf der Fläche, **weiß füllt
   das Feld erst bei Fokus**.
 - Inputs sind `radius-md` (12px), **nicht** Pill — nur Buttons sind Pill.
 - Fokus: weiße Füllung + Purple-Rand + weicher Purple-Ring
   (`--border-strong` + Tint).
 - Labels über den Feldern, nie Placeholder-als-Label.
-- **Selects nur als `.bm-select`** *(Nils, 2026-07-24)*: Das Rezept
+- **Selects nur als `.bm-select`**: Das Rezept
   in tokens.css bringt das Chevron mit (`appearance: none` +
   SVG-Chevron, 16px vom Rand — symmetrisch zum linken Padding).
   Das native Browser-Chevron ist tabu: Es klebt an der rechten
@@ -107,8 +107,7 @@ der Flächenrhythmus gliedert die Seite, nicht Trennlinien allein.
 - **Header (Stand Website):** fix, `64px` hoch (`h-16`), startet
   transparent und wird beim Scrollen solide: `backdrop-blur-xl` +
   `bg-white/30` (auf dunklen Sektionen `bg-charcoal/25`), Haarlinie
-  unten. **Die Haarlinie ist beziffert** *(Nils, 2026-07-24 — ein
-  Dashboard zeichnete volles Schwarz)*: `border-charcoal/10`
+  unten. **Die Haarlinie ist beziffert**: `border-charcoal/10`
   (`rgba(28,28,30,0.10)`), auf dunklen Sektionen `border-white/10`,
   im Ruhezustand `border-transparent` (Quelle: `Nav.tsx` der
   Website). Nie volles Charcoal oder Schwarz — die Linie trennt
@@ -166,7 +165,7 @@ verboten.
 
 ## 7.7 Bildsprache
 
-> ⚠️ **Work in progress** *(Nils, 2026-07-14)*: Das Editorial-Foto-Konzept
+> ⚠️ **Work in progress**: Das Editorial-Foto-Konzept
 > dieses Abschnitts ist überholt — die Website arbeitet heute ohne
 > Fotografie: feine Linien im topografischen Stil auf Gradients und
 > konstruierte Vektor-Icons. Das neue Bildkonzept ist in Klärung.
@@ -194,7 +193,7 @@ Heroes und Cover-Slides.
   Bildwelt, fehlendes Logo): Gestreiften Platzhalter-Block mit
   Caption in Inter verwenden, die beschreibt, was dort hingehört.
   Nie eine dekorative Illustration erfinden.
-- **Platzhalter sind Arbeitsstand** *(Nils, 2026-10-30)*: In nichts,
+- **Platzhalter sind Arbeitsstand**: In nichts,
   was nach außen geht (PDF, PPTX, Versand-HTML, veröffentlichte
   Seite), steht ein Platzhalter, weder gestreift noch als „[ … ]“.
   Vor der Weitergabe wird das Asset besorgt oder die Stelle ohne
@@ -216,7 +215,7 @@ Heroes und Cover-Slides.
 
 ## 7.8 Slide-Decks
 
-**Leitsatz** *(Nils, 2026-10-30)*: Die Regeln sind Leitplanken. Ziel
+**Leitsatz**: Die Regeln sind Leitplanken. Ziel
 sind Decks, die gut aussehen und Spaß machen: sauber, dynamisch,
 freundlich. Wird eine Slide durch eine Regel dröge, ist die Regel
 falsch angewendet. Hart und messbar sind nur die Qualitätsregeln,
@@ -224,7 +223,7 @@ die nicht bremsen (feste Kopfzone, Fußzeile und Sperrzone, keine
 farbigen Kanten, Farben aus Tokens und Katalog, Redigat). Alles
 andere ist Balance.
 
-**Zwei Wege, ein Regelwerk** *(Nils, 2026-10-30)*:
+**Zwei Wege, ein Regelwerk**:
 
 - **Standard: Slides-Artefakt in claude.ai** mit dem Bridgemaker
   Design System als Grundlage. Kollegen arbeiten mit (Einladen wie
@@ -236,8 +235,7 @@ andere ist Balance.
 
 Die folgenden Regeln gelten für beide Wege.
 
-- **Rhythmus statt Einheitsform** *(Nils, 2026-10-30 — ersetzt den
-  Linien-Nordstern vom 2026-07-17)*: Ein Deck lebt vom Wechsel.
+- **Rhythmus statt Einheitsform**: Ein Deck lebt vom Wechsel.
   Feine Seiten mit Linien, Spalten und Tabellen wechseln mit
   Seiten, die Fläche zeigen: getönte Karten, große Zahlen, Bilder,
   Bühnen. Keine Form dominiert. Folgen zwei, drei Seiten derselben
@@ -252,7 +250,7 @@ Die folgenden Regeln gelten für beide Wege.
   Typo-Stufe, auch im 50/50-Zweispalter), ein Resultat wird anders
   exponiert (Resultat-Band), ein Prozess läuft. Aufeinanderfolgende
   Phasen laufen horizontal, als Kolumnen in Ablaufrichtung oder
-  Roadmap *(Nils, 2026-07-23)*. Für jede Struktur gibt es mehrere
+  Roadmap. Für jede Struktur gibt es mehrere
   gute Formen (Linien-Spalten oder Karten, Tabelle oder Zahlenreihe);
   welche, entscheidet der Rhythmus des Decks. Ein gefülltes Raster
   ist noch keine Slide.
@@ -261,10 +259,8 @@ Die folgenden Regeln gelten für beide Wege.
   Position; der Inhalt füllt den Raum darunter, nie umgekehrt.
   Blätter-Test: Beim Durchschalten springt nichts, weder Kopfzeile,
   Headline, Fußzeile und Seitenzahl noch wiederkehrende Elemente
-  (Tabellenkopf, Spaltenraster, Serien-Headline) *(Nils,
-  2026-07-24)*.
-- **Serien-Slides — ein Inhalt über mehrere Seiten** *(Nils,
-  2026-07-24)*: Läuft dieselbe Struktur über mehrere Slides (z. B.
+  (Tabellenkopf, Spaltenraster, Serien-Headline).
+- **Serien-Slides — ein Inhalt über mehrere Seiten**: Läuft dieselbe Struktur über mehrere Slides (z. B.
   ein Tabellen-Inventar), steht beim Blättern alles: EINE
   konstante, einzeilige Headline (kein „Fortsetzung"-Zusatz, die
   Seitenzahl trägt die Fortsetzung), identische Spaltenbreiten,
@@ -275,8 +271,7 @@ Die folgenden Regeln gelten für beide Wege.
   ineinander. Zwischenüberschriften trennen sich durch Raum, nicht
   durch eigene Striche. In einer Karte keine gestapelten
   Linien-Listen: ein Inhalt, ein Gliederungsmittel.
-- **Typografie: drei Basisgrößen, höchstens fünf** *(Nils,
-  2026-10-30 — ersetzt „max. drei Textgrößen")*: Die Basis sind
+- **Typografie: drei Basisgrößen, höchstens fünf**: Die Basis sind
   Headline, Inhalt und Meta (Eyebrow, Quellen, Fußzeile,
   Bildunterschrift). Dazu kommen pro Slide bis zu zwei
   Auszeichnungen, etwa eine große Zahl und ein Kartentitel, oder
@@ -285,26 +280,25 @@ Die folgenden Regeln gelten für beide Wege.
 - **Headlines: max. zwei Zeilen, ohne Geviertstrich.** Löst eine
   Headline die dritte Zeile aus, wird redigiert, nicht geschrumpft.
   Umbruch nach Sinn. Gedankenstriche sind in Decks tabu, im
-  Fließtext wie in Headlines *(Nils, 2026-07-22)*.
+  Fließtext wie in Headlines.
 - **Kopf- und Fußzeile als System** *(2026-07-17)*: Kopfzeile = das
   Kapitel-Label „NN / Kapitel" links (Eyebrow, neutral). Fußzeile =
   Wortmarke + Kunde, Partner oder Projekt links, Seitenzahl rechts.
   Beide auf jeder Slide außer den Moment-Slides Cover, Zitat und
   Schluss, immer an derselben Position. **Die Reserve über der
-  Fußzeile ist Sperrzone** *(Nils, 2026-07-24)*: Kein
+  Fußzeile ist Sperrzone**: Kein
   Content-Element läuft hinein, auch wenn es „noch auf die Seite
   passt". Wer hineinläuft, kürzt oder teilt die Slide.
 - **Cover-Kopf nach Anlass:** Die Logo-Brücke (Wortmarke, Linie,
   Kunden- oder Partnerlogo) verbindet zwei Marken und gehört auf
-  Kunden- und Partnerdecks. Interne Decks führen nur die Wortmarke
-  *(Nils, 2026-07-22)*. Die Linie setzt nahtlos am Strich der
+  Kunden- und Partnerdecks. Interne Decks führen nur die Wortmarke. Die Linie setzt nahtlos am Strich der
   Wortmarke an, auf derselben Höhe.
 - **Grund Off-White, Moment-Flächen mit Bedeutung:** Content-Slides
   stehen auf Off-White. Farbflächen tragen Momente: Cover dunkel
   (Charcoal + `bg-kasane-cta` + topografische Konturen, rechts
   dicht, links offen zum Text), Kapiteltrenner auf den Bändern
   `bg-kasane-band-*` (große Ziffer light, Konturen in `#C5C0B8`),
-  Zitat auf `bg-stimme-teal` *(Nils, 2026-07-24)*, Schluss auf
+  Zitat auf `bg-stimme-teal`, Schluss auf
   `bg-contact-cta-static` + konzentrische Konturen. Mehrere Trenner
   variieren Band-Farbwelt und Linienbild. Andere vibrante
   Website-Rezepte (`bg-commercial-os`, `bg-kasane-plum` …) sind in
@@ -323,14 +317,14 @@ Die folgenden Regeln gelten für beide Wege.
   (Resultat-Band: Mauve-Tint, Eyebrow und Satz in Deep-Plum, Satz
   bold). Nie eine farbige Kante an einer Karte (guidelines/04
   §4.2).
-- **Fläche nutzen** *(Nils, 2026-10-30, verschärft)*: Der Inhalt
+- **Fläche nutzen**: Der Inhalt
   verteilt sich über die verfügbare Höhe bis zur Sperrzone. Kein
   Loch zwischen Headline und Inhalt, kein unteres Drittel, das ohne
   Absicht leer bleibt, keine leere rechte Hälfte. Reicht der Inhalt
   nicht für die Fläche, wird er größer gesetzt (Auszeichnung), mit
   einem Bild oder einer Grafik ergänzt oder mit der Nachbarslide
   zusammengelegt.
-- **Farbe mit Bedeutung** *(Nils, 2026-10-30 — erweitert)*: Eine
+- **Farbe mit Bedeutung**: Eine
   Farbwelt pro Slide als Grundsatz. Farbe kommt aus Inhalten:
   Badges, Zielwerte, Resultat-Bänder, Grafiken und **Kennzahlen und
   Auszeichnungen in den Deep-Tönen einer Familie, wenn die Farbe
@@ -340,7 +334,7 @@ Die folgenden Regeln gelten für beide Wege.
   Daten-SVGs in einer Farbfamilie.
 - **Große Ziffern** (KPIs, Karten-Nummern): immer light
   (`font-weight: 300`), in Charcoal oder im Deep-Ton der Identität.
-- **Bilder rein** *(Nils, 2026-10-30)*: Vorhandene Assets werden
+- **Bilder rein**: Vorhandene Assets werden
   eingebaut: Wortmarke und Partnerlogos, Kundenlogo-Bänder,
   Produkt-Screenshots im Device-Mockup, Fotos aus Projekten.
   Referenz-Visuals stehen im Argument (Bausteine links, Mockup
@@ -352,7 +346,7 @@ Die folgenden Regeln gelten für beide Wege.
   Diagramm, eine Karte, eine Timeline oder ein Schaubild hilft, wird
   es gebaut, als erster Draft, der gemeinsam iteriert wird (§7.11).
 - **Icons:** nur Lucide, Strich 1.5 (`09 §9.8`), einfarbig in
-  der Textfarbe des Kontexts *(Nils, 2026-07-23)*, funktional statt
+  der Textfarbe des Kontexts, funktional statt
   dekorativ. Eine Icon-Kachel (weiße Fläche in einer getönten
   Karte) ist erlaubt.
 - **Badges in Decks:** rechtsbündig am Zeilenende, nie im
@@ -379,7 +373,7 @@ Die folgenden Regeln gelten für beide Wege.
 
 ### 7.8.1 Slides-Artefakt (Standard)
 
-*(Nils, 2026-10-30)* Ein Deck entsteht in claude.ai als Artefakt vom
+Ein Deck entsteht in claude.ai als Artefakt vom
 Typ „Slides" mit dem **Bridgemaker Design System** als Grundlage.
 Die Slides-Vorlage liest aus dem Design System die README und die
 Tokens; diese Regeln sind dort verlinkt.
@@ -448,7 +442,7 @@ skaliert verlustfrei).
   th-Breiten und `.deck-body` auf `justify-content: flex-start`.
 - **Cover-Brücke:** Der `.cover-bridge`-Container läuft fest 24px
   hoch und zentriert (`align-self: center`, nie `stretch`); interne
-  Decks setzen `.cover-head-intern` *(Nils, 2026-07-24)*.
+  Decks setzen `.cover-head-intern`.
 - **Topografische Konturen:** Generator
   `templates/deck-topo-konturen.js` (cover/schluss); bei mehreren
   Trennern Seed = Basis + Kapitelnummer.
@@ -472,7 +466,7 @@ skaliert verlustfrei).
 
 ### 7.8.3 Ausnahme: interaktive Artefakte im Deck-Look
 
-*(Nils, 2026-09-29)* Manche Seiten sehen aus wie ein Deck, sind aber
+Manche Seiten sehen aus wie ein Deck, sind aber
 keine Lese-Artefakte: Die Website erzeugt sie aus Daten, sie sind
 klickbar und werden als Link geteilt, nicht als PDF. Erster Fall ist
 das Tautiom-Transform-Deck (Website-Repo `src/lib/transform-deck/`,

@@ -414,9 +414,9 @@ Seven questions every text must pass:
 
 **v1.0 — May 7, 2026** — First approved version. Consolidates §11 of the brand styleguide with `style_menschlich.md` and findings from the partner survey of April 2026. Replaces both source documents.
 
-**v1.1 — July 14, 2026** — Added 3.1.12 (enumerations flow as sentences: no middot chains anywhere, em dashes rationed) plus the matching copy micro-rules. Middots purged from all canon documents. Approved by Nils Sanders.
+**v1.1 — July 14, 2026** — Added 3.1.12 (enumerations flow as sentences: no middot chains anywhere, em dashes rationed) plus the matching copy micro-rules. Middots purged from all canon documents.
 
-**v1.2 — July 21, 2026** — Renamed: the guide is now titled "Bridgemaker Tone of Voice" (previously "Bridgemaker Voice & Style Guide"). No content changes. Approved by Nils Sanders.
+**v1.2 — July 21, 2026** — Renamed: the guide is now titled "Bridgemaker Tone of Voice" (previously "Bridgemaker Voice & Style Guide"). No content changes.
 
 **v1.3 — December 9, 2026** — Added 3.1.13 (write from the reader's side: no context leakage) and the matching seventh self-check question.
 

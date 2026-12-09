@@ -3,10 +3,8 @@
 Hier liegen die Quellen für die Bridgemaker-Skills in Langdock. Die
 Venture-Architekten arbeiten mit Langdock und bauen dort **das
 komplette Deck selbst**: Rohinhalte strukturieren, Slides texten,
-im Canvas setzen und Slide für Slide iterieren (Entscheidung Nils,
-21.07.2026 — keine Übergabe an ein Deck-Team). Am Ende geht die
-heruntergeladene Deck-HTML durch das **Quality-Gate** (aktuell:
-Nils mit deck-lint + Sehpflicht in Claude Code), das das
+im Canvas setzen und Slide für Slide iterieren (keine Übergabe an ein Deck-Team). Am Ende geht die
+heruntergeladene Deck-HTML durch das **Quality-Gate** (deck-lint + Sehpflicht in Claude Code), das das
 Versand-PDF erzeugt — die Canvas-HTML selbst geht nie an Kunden.
 
 ## Inhalt

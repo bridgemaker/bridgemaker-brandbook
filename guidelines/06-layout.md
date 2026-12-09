@@ -43,7 +43,7 @@ eigenen Pixelwert tippt, sollte sich fragen, warum.
   schweben" (siehe [`04-surfaces-glass.md`](04-surfaces-glass.md) §4.1).
 - **Negativraum ist ein Marken-Asset.** Im Zweifel: mehr davon.
 
-## 6.5 Eine Stufe Luft *(Nils, 2026-10-30)*
+## 6.5 Eine Stufe Luft
 
 Bridgemaker setzt Abstände **eine Stufe größer** als die gängigen
 UI-Kit-Defaults (shadcn, Tailwind-Beispiele, Vorlagen aus anderen
@@ -59,7 +59,7 @@ Zugehörigkeit, die Stufe Luft trennt die Gruppen. Die verbindlichen
 Werte für Produkt-Komponenten stehen in
 [`09-shadcn-radix-mapping.md`](09-shadcn-radix-mapping.md) §9.6.
 
-## 6.6 Randabstand: nichts klebt an einer Kante *(Nils, 2026-10-30)*
+## 6.6 Randabstand: nichts klebt an einer Kante
 
 Kein Inhalt berührt die Kante seines Containers, an keiner Seite.
 Der häufigste Fehler sitzt **unten**: Das letzte Element einer

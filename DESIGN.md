@@ -1,6 +1,6 @@
 # Brandbook v2 — Design-Dokument
 
-Stand: 2026-07-14, beschlossen mit Nils, ersetzt `ROADMAP.md` (v1.0)
+Stand: 2026-07-14, ersetzt `ROADMAP.md` (v1.0)
 
 ## Kontext & Ziel
 
@@ -40,26 +40,26 @@ Widerspruch zum alten Brandbook gewinnt die Website.
 6. **Voice-Guide wird Kapitel:** Der Voice & Style Guide v1.0 lebt
    wortgleich als `guidelines/08-voice.md` (Änderungen verlangen
    Leadership-Review). Die Duplikate (`uploads/`, `voice/`) sind gelöscht.
-7. **Sprache Deutsch** *(Nils, 2026-07-14)*: Die Guidelines sind auf
+7. **Sprache Deutsch**: Die Guidelines sind auf
    Deutsch — Muttersprache der Organisation; Publikationen entstehen
    grundsätzlich zweisprachig DE/EN. Nur der Voice-Guide bleibt wortgleich
    Englisch.
-8. **Nichts ungeprüft aus Alt-Dateien** *(Nils, 2026-07-14)*: Kein Inhalt
+8. **Nichts ungeprüft aus Alt-Dateien**: Kein Inhalt
    aus v1.1 oder anderen alten Brand-Dateien übernehmen, ohne gegen die
    Website abzugleichen — sie ist die Source of Truth. Die Prüfung hat
    mehrere v1.1-Regeln gekippt (siehe erweiterte Konfliktliste).
-9. **Site-Gradients gehören in den Kanon** *(Nils, 2026-07-14)*: Die auf
+9. **Site-Gradients gehören in den Kanon**: Die auf
    der Website entstandenen Gradient-Flächen (Hebel-, Case-, Stimmen-,
    Band-Gradients) sind Teil des Regelwerks und dürfen in zukünftigen
    Publikationen eingesetzt werden — als Katalog in Kapitel 04.
-10. **Phase 6 vor Phase 5** *(Nils, 2026-07-14)*: Erst eigenes Repo mit
+10. **Phase 6 vor Phase 5**: Erst eigenes Repo mit
     v2-Basis-Commit (Git-Netz), dann der Starter-Kit-Umbau in kleinen
     Commits. Historie macht Git — keine Backup-Dateien.
-11. **Komponenten-Basis: shadcn/ui + Radix UI** *(Nils, 2026-10-30)*:
+11. **Komponenten-Basis: shadcn/ui + Radix UI**:
     shadcn/ui (Style new-york) auf dem `radix-ui`-Sammelpaket als Basis
     des Starter-Kits; Theming ausschließlich über das explizite Mapping
     aus Kapitel 09, Abstände eine Stufe luftiger als der Default.
-12. **Sage gestrichen** *(Nils, 2026-07-14)*: Sage ist keine benannte
+12. **Sage gestrichen**: Sage ist keine benannte
     Marken-/Chart-Farbe mehr (Familie, Tokens, Badge entfernt); ein
     Nachfolger ist noch nicht definiert. Es bleiben nur die faktisch
     genutzten Reste der Website: `surface-sage` als Fläche und Grüntöne
@@ -194,7 +194,7 @@ brandbook-repo/
 
 ## Vorgehen (Phasen mit Review-Gates)
 
-1. **Guidelines schreiben** (Kanon, Kapitel 01–09) — Review-Gate mit Nils
+1. **Guidelines schreiben** (Kanon, Kapitel 01–09) — Review-Gate
 2. **Tokens abgleichen** (`tokens.css` + `tokens.json` gegen `globals.css`)
 3. **CLAUDE.md destillieren**
 4. **HTML-Brandbook umbauen** — Review-Gate im Browser

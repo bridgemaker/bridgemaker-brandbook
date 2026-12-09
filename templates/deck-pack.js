@@ -41,7 +41,7 @@ const deckDir = path.dirname(path.resolve(deckPath));
 const base = path.basename(deckPath, '.html');
 let html = fs.readFileSync(deckPath, 'utf8');
 
-/* Platzhalter sind Arbeitsstand (07 §7.7, Nils 2026-10-30): Was
+/* Platzhalter sind Arbeitsstand (07 §7.7): Was
    deck-pack erzeugt, geht nach außen — dort steht kein Platzhalter.
    --entwurf erlaubt bewusst einen internen Zwischenstand. */
 if (!args.includes('--entwurf')) {

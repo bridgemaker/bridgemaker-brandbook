@@ -12,7 +12,7 @@
      Kapiteltrenner nur die Fußzeile, Cover/Zitat/Schluss nichts —
      und die Fußzeile steht überall an derselben Position
    - Max. fünf Textgrößen pro Seite: drei Basisgrößen (Headline /
-     Content / Meta) plus bis zu zwei Auszeichnungen (Nils, 2026-10-30)
+     Content / Meta) plus bis zu zwei Auszeichnungen
    - Grund Off-White auf Content-Slides; kein rohes Purple auf Dunkel
    - Kein Mono außerhalb von echtem Code (auch nicht für Platzhalter),
      keine fremden Schriften
@@ -23,7 +23,7 @@
    - Cover-Kopf: .cover-head-Zeile mit Wortmarke (kein Ad-hoc-
      Aufbau); cover-head-intern nur auf dem .cover-head-Container
    - Logo-Brücke: die Linie setzt nahtlos und auf Strichhöhe an
-     der Wortmarke an (Nils-Review 24.07. — ein Kundenlogo über
+     der Wortmarke an (ein Kundenlogo über
      24px hob die ge-stretch-te Linie ab)
    - Fußzeilen-Schutzzone: kein Content-Element dringt in die
      --deck-pad-b-Reserve ein — nicht erst die Seitenkante zählt
@@ -32,7 +32,7 @@
      Blättern (identische th-Signatur = eine Serie)
    - Farbige Kanten an Boxen: einseitige/ungleiche Border, farbiger
      Rahmen, einseitiger Inset-Shadow, ::before/::after-Balken,
-     Streifen-Div am Rand — an jeder Seite verboten (Nils, 08.10.)
+     Streifen-Div am Rand — an jeder Seite verboten
 
    Nutzung (im Deck-Ordner oder mit Pfad):
      node ../templates/deck-lint.js <deck>.html
@@ -148,7 +148,7 @@ function lintInPage() {
          Gedankenstrich-Check ausgenommen, wie Eyebrows/Headlines. */
       if (!el.closest('.deck-title, .type-eyebrow, h1, h2') && cs.fontStyle !== 'italic') bodyText += ' ' + txt;
 
-      /* Mono ist nur für echten Code legitim (Nils, 2026-10-30);
+      /* Mono ist nur für echten Code legitim;
          Platzhalter laufen in Inter. */
       const ff = cs.fontFamily;
       const istPlatzhalter = el.closest('code, pre');
@@ -178,7 +178,7 @@ function lintInPage() {
     if (/[·•]/.test(slideText)) err('Middot/Bullet-Zeichen im Text — Aufzählungen laufen als Satz mit Komma und „und".');
     const emoji = (slideText.match(/\p{Extended_Pictographic}/gu) || []).filter(c => !'©®™'.includes(c));
     if (emoji.length) err(`Emoji im Text (${[...new Set(emoji)].join(' ')}) — Emoji sind tabu.`);
-    /* Platzhalter sind Arbeitsstand (07 §7.7, Nils 2026-10-30): im
+    /* Platzhalter sind Arbeitsstand (07 §7.7): im
        Entwurf okay, nach außen nie — deck-pack verweigert dann. */
     if (s.querySelector('.placeholder-frame, .placeholder-caption, .bg-stripes-diagonal') || /\[\s[^\]]+\s\]/.test(slideText)) {
       warn('Platzhalter auf der Slide — vor der Weitergabe Asset besorgen oder die Stelle ohne Bild bauen (deck-pack verweigert sonst).');
@@ -210,7 +210,7 @@ function lintInPage() {
     }
 
     /* Farbige Kanten an Boxen — absolut verboten, an jeder Seite
-       (guidelines/04 §4.2, Nils 2026-10-08). Gemessen am echten
+       (guidelines/04 §4.2). Gemessen am echten
        Layout: einseitige oder ungleich starke Border, farbiger
        Rahmen ringsum, einseitiger Inset-Shadow, Balken als
        ::before/::after oder schmales Div am Rand einer Box.
@@ -279,7 +279,7 @@ function lintInPage() {
     /* Fußzeilen-Schutzzone: --deck-pad-b (Slide-padding-bottom)
        ist Sperrzone. Inhalt, der „noch auf die Seite passt", aber
        in die Reserve läuft, kollidiert optisch mit der Fußzeile —
-       der Überlauf-Check oben sieht das nicht (Nils, 24.07.). */
+       der Überlauf-Check oben sieht das nicht. */
     if (!moment) {
       const padB = parseFloat(getComputedStyle(s).paddingBottom) || 0;
       const limitY = rect.bottom - padB * scale;
@@ -317,7 +317,7 @@ function lintInPage() {
          Wortmarken-SVG liegt bei 24.5/48 ihrer Höhe (Strich y
          21.92–27.08 von 48). Historische Bruchstelle: ein
          Kundenlogo über 24px hebt einen ge-stretch-ten
-         .cover-bridge-Container samt Linie an (Nils, 24.07.). */
+         .cover-bridge-Container samt Linie an. */
       const bridgeLineEl = ch && ch.querySelector('.cover-bridge > rect, .cover-bridge > svg > rect, .cover-bridge > div');
       const bridgeLine = bridgeLineEl;
       const wmImg = ch && ch.querySelector('img[src*="wordmark"], img[data-wm]');
@@ -330,7 +330,7 @@ function lintInPage() {
         /* Die Linie überdeckt den Wortmarken-Strich vollständig (er
            beginnt bei 290.553/386 der Breite): das skalierte SVG
            rendert den Strich weicher als die Linie, sonst entsteht
-           sichtbar eine Stufe (Nils, 2026-10-30). */
+           sichtbar eine Stufe. */
         const dashStart = wr.left + wr.width * (290.553 / 386);
         const late = round((lr.left - dashStart) / scale);
         if (late > 1) err(`Brückenlinie beginnt ${late}px zu spät — sie überdeckt den Wortmarken-Strich ganz (left: -47.72px im .cover-bridge), sonst entsteht eine Stufe.`);
@@ -383,7 +383,7 @@ function lintInPage() {
   /* Serien-Register: aufeinanderfolgende Slides mit derselben
      Tabellen-Signatur sind EINE Serie — beim Blättern stehen
      Headline (Text UND Zeilenzahl), Tabellen-Oberkante und
-     Spaltenraster wie angenagelt (Nils, 24.07.). */
+     Spaltenraster wie angenagelt. */
   for (let k = 1; k < tables.length; k++) {
     const a = tables[k - 1], b = tables[k];
     if (b.n !== a.n + 1 || a.sig !== b.sig) continue;

@@ -7,7 +7,7 @@
    (Clone, kein Kopieren: Kopien driften) und einem
    SessionStart-Hook, der den Kanon bei jedem Sitzungsbeginn
    aktualisiert und die neuen Regel-Commits seit dem letzten
-   Arbeitsstand meldet (Workflow-Beschluss Nils, 2026-07-24).
+   Arbeitsstand meldet.
 
    Nutzung (aus dem Brandbook-Repo):
      node templates/new-app.js <zielordner> [--projekt "Name"]
