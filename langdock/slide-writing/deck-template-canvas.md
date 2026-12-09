@@ -17,8 +17,8 @@ Nichts weglassen, nichts umbauen. Der Kommentar in Zeile 2
 
 <!-- ============================================================
      BRIDGEMAKER DECK-TEMPLATE (guidelines/07 §7.8)
-     Neufassung 2026-07-17 nach dem Nordstern-Review:
-     Linien statt Boxen. Visuelle Referenz:
+     Rückfallweg (Standard ist das Slides-Artefakt, §7.8.1).
+     Rhythmus aus Linien- und Flächen-Seiten. Visuelle Referenz:
      ../assets/referenz/website-2026-07/
 
      So benutzt du dieses File:
@@ -34,12 +34,12 @@ Nichts weglassen, nichts umbauen. Der Kommentar in Zeile 2
      3. Weitergabe IMMER als PDF: im Browser Drucken → als PDF
         sichern (eine Seite pro Slide, macht deck-stage.js).
 
-     Deck-Regeln — nicht verhandelbar:
-     - NORDSTERN: Eine Bridgemaker-Slide ist Typografie auf ruhigem
-       Grund, gegliedert durch Linien. Boxen sind die Ausnahme mit
-       Bedeutung (benanntes Ding, Zitat, Bühne für Illustration).
-       Reine Information (Listen, Zahlen, Vergleiche, Prozesse)
-       läuft über Hairlines, Spalten und Abstände — nie über Karten.
+     Deck-Regeln — Leitplanken, keine Zwangsjacke (Ziel: Decks,
+     die gut aussehen und Spaß machen):
+     - RHYTHMUS: Feine Seiten mit Linien, Spalten und Tabellen
+       wechseln mit Flächen-Seiten (getönte Karten, große Zahlen,
+       Bilder). Keine Form dominiert; nach zwei, drei Seiten
+       derselben Machart wechselt die Form.
      - DIE HEADLINE STEHT: Auf jeder Content-Slide beginnt die
        Headline an exakt derselben Position (das Grundgerüst unten
        erzwingt das). Der Inhalt füllt den Raum darunter — nie
@@ -81,9 +81,10 @@ Nichts weglassen, nichts umbauen. Der Kommentar in Zeile 2
        <br /> (dann style="text-wrap: initial"); Gedankenstrich
        nie am Zeilenanfang; im Fließtext Gedankenstriche GANZ
        vermeiden (AI-Slop-Signal), in Headlines als Struktur ok.
-     - Max. DREI TEXTGRÖSSEN pro Seite: Headline / Content / Meta
-       (12px). Quellen und Fußnoten laufen als .source-note im
-       Meta-Register, nie als eigene Stufe.
+     - TYPO: drei Basisgrößen (Headline / Content / Meta 12px) plus
+       bis zu zwei Auszeichnungen (große Zahl, Kartentitel), max.
+       fünf. Quellen und Fußnoten laufen als .source-note im
+       Meta-Register.
      - RAUM: Boxen umschließen ihren Inhalt eng — Leerraum lebt
        auf Slide-Ebene, nicht in aufgeblasenen Karten. Grafiken
        füllen ihre Spalte über die Geometrie (viewBox), nie durch
@@ -167,6 +168,19 @@ Nichts weglassen, nichts umbauen. Der Kommentar in Zeile 2
 
   /* Sage als benannte Farbe gestrichen (2026-07-14) — Grüntöne existieren
      nur noch als Bestandteile der Gradient-Rezepte und als surface-sage. */
+
+  /* ---------- Status-Farben — nur für Bewertungen (guidelines/02 §2.8) ----------
+     Website: --color-status-* in globals.css, Klassen bg-/text-status-*.
+     Base für Balken/Zahlen auf Hell, Tint als Fläche mit Charcoal-Text.
+     Nie Deko, nie Chart-Serie, nicht auf Dunkel. */
+  --status-good:          #3F9A6E;
+  --status-good-tint:     #E0F0E8;
+  --status-warn:          #D6A63A;
+  --status-warn-tint:     #F7EBD0;
+  --status-poor:          #D4703B;
+  --status-poor-tint:     #F8E3D6;
+  --status-critical:      #C4403C;
+  --status-critical-tint: #F7DDDB;
 
   /* ---------- Neutrals ---------- */
   --charcoal:  #1C1C1E;
@@ -291,7 +305,7 @@ a:not([class]):hover, a.bm-link:hover { text-decoration: underline; text-underli
 .type-display    { font-size: clamp(40px, 5.5vw, 64px); font-weight: 600; line-height: 1.10; letter-spacing: -0.03em; }
 .type-h1         { font-size: clamp(32px, 4.2vw, 48px); font-weight: 600; line-height: 1.15; letter-spacing: -0.025em; }
 .type-h2         { font-size: clamp(26px, 3vw, 32px);   font-weight: 600; line-height: 1.25; letter-spacing: -0.025em; }
-.type-stat       { font-size: clamp(28px, 3vw, 36px);   font-weight: 500; line-height: 1.10; letter-spacing: -0.025em; }
+.type-stat       { font-size: clamp(28px, 3vw, 36px);   font-weight: 300; line-height: 1.10; letter-spacing: -0.025em; }
 .type-h3         { font-size: 24px; font-weight: 500; line-height: 1.30; letter-spacing: -0.5px; }
 .type-h4         { font-size: 20px; font-weight: 500; line-height: 1.40; letter-spacing: -0.3px; }
 .type-card-title { font-size: 18px; font-weight: 600; line-height: 1.45; letter-spacing: -0.3px; }
@@ -316,6 +330,13 @@ a:not([class]):hover, a.bm-link:hover { text-decoration: underline; text-underli
 .bm-card-sage  { background: var(--surface-sage); }
 .bm-card-sand  { background: var(--surface-sand); }
 .bm-card-dark  { background: var(--charcoal); color: var(--off-white); }
+
+/* Hervorhebung: weiß flach (bm-card) → shallow (+ card-clean) → Surface
+   (bm-card-* + card-elevated) = DAS Mittel der Hervorhebung. Outline-Box
+   (transparent, var(--border-subtle) rundum) nimmt zurück.
+   VERBOTEN: farbige/stärkere Kante an nur einer Seite einer Box (oben,
+   links, egal wo; border-t-* und border-l-*, inset-Shadow, ::before-Balken)
+   und farbige Rahmen als Hervorhebung. Siehe guidelines/04 §4.2. */
 
 /* Paper — weiße matte Karte: knackige Inset-Haarlinie + nahe Elevation */
 .card-clean {
@@ -791,7 +812,7 @@ a:not([class]):hover, a.bm-link:hover { text-decoration: underline; text-underli
   padding: 0 var(--space-4);
   border: var(--border-subtle);
   border-radius: var(--radius-md);
-  background: transparent; /* Outline-only im Ruhezustand (Nils, 2026-07-14) */
+  background: transparent; /* Outline-only im Ruhezustand */
   font: 400 16px/1.6 var(--font-sans);
   color: var(--charcoal);
   transition: border-color var(--duration-fast) var(--ease-out),
@@ -799,9 +820,7 @@ a:not([class]):hover, a.bm-link:hover { text-decoration: underline; text-underli
               box-shadow var(--duration-fast) var(--ease-out);
 }
 .bm-textarea { height: auto; padding: 12px var(--space-4); min-height: 120px; }
-/* Select: eigenes Chevron, IM Rezept erzwungen (Nils, 2026-07-24 —
-   ein Mitarbeiter-Dashboard zeigte das native Browser-Chevron hart
-   an der rechten Kante): appearance: none schaltet das native
+/* Select: eigenes Chevron, IM Rezept erzwungen: appearance: none schaltet das native
    Dreieck ab, das SVG-Chevron (Charcoal, 12×8) sitzt 16px vom
    Rand — symmetrisch zum linken Padding. */
 .bm-select {
@@ -824,6 +843,206 @@ a:not([class]):hover, a.bm-link:hover { text-decoration: underline; text-underli
 .bm-help  { font: 400 12px/1.4 var(--font-sans); color: var(--mid); margin-top: 6px; }
 
 /* ============================================================
+   Icons — Lucide, einzige Icon-Quelle (guidelines/09 §9.8)
+   React: lucide-react. Statisch: SVG aus assets/icons/lucide/
+   inline einsetzen (stroke="currentColor" erbt die Textfarbe).
+   Strichstärke überall 1.5.
+   ============================================================ */
+svg.lucide, .lucide { stroke-width: 1.5; }
+.bm-icon { display: inline-flex; flex: none; width: 24px; height: 24px; color: inherit; vertical-align: middle; }
+.bm-icon svg { width: 100%; height: 100%; }
+
+/* ============================================================
+   Floating Sidebar — Navigation interner Tools (guidelines/09 §9.12)
+   Glas-Insel links, einklappbar zur Pill-Säule (68px), auf Mobile
+   als Insel unten. Navigation bleibt schwarz-weiß; die Auswahl ist
+   eine leise Tönung, kein Charcoal-Block.
+
+   Aufbau:
+   <div class="bm-app" data-sidenav="expanded|collapsed">
+     <nav class="bm-sidenav"> … </nav>
+     <nav class="bm-bottomnav"> … </nav>   (Mobile)
+     <main class="bm-app-main"> … </main>
+   </div>
+   ============================================================ */
+.bm-app { --bm-sidenav-w: 280px; }
+.bm-app[data-sidenav="collapsed"] { --bm-sidenav-w: 68px; }
+
+/* Inhalt rückt um Insel + Luft ein; unten Platz bis zur Kante. */
+.bm-app-main {
+  min-height: 100vh;
+  padding: var(--space-8) var(--space-8) var(--space-16);
+  padding-left: calc(var(--bm-sidenav-w) + var(--space-4) + var(--space-8));
+  transition: padding-left var(--duration-base) var(--ease-out);
+}
+
+.bm-sidenav {
+  position: fixed;
+  inset: var(--space-4) auto var(--space-4) var(--space-4);
+  z-index: 40;
+  width: var(--bm-sidenav-w);
+  display: flex; flex-direction: column;
+  padding: var(--space-3);
+  border-radius: var(--radius-2xl);
+  /* Glas wie .card-glass: es gibt etwas zu frosten (scrollender Inhalt) */
+  background-image: linear-gradient(135deg, rgba(255,255,255,0.72), rgba(255,255,255,0.46));
+  -webkit-backdrop-filter: blur(24px) saturate(1.5);
+  backdrop-filter: blur(24px) saturate(1.5);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.9),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.55),
+    0 0 0 1px rgba(28, 28, 30, 0.04),
+    0 1px 2px rgba(28, 28, 30, 0.05),
+    0 6px 16px -8px rgba(28, 28, 30, 0.12);
+  transition: width var(--duration-base) var(--ease-out),
+              border-radius var(--duration-base) var(--ease-out);
+}
+@supports not (backdrop-filter: blur(1px)) { .bm-sidenav, .bm-bottomnav { background: var(--white); } }
+[data-sidenav="collapsed"] .bm-sidenav { border-radius: var(--radius-pill); }
+/* Vorschau im Brandbook: Insel im Fluss statt fixiert */
+.bm-sidenav.bm-sidenav-static { position: relative; inset: auto; height: 100%; }
+
+/* Marke: ausgeklappt Wortmarke (20px), eingeklappt der Gedankenstrich
+   im schwarzen Kreis — passt zur Pill-Säule und zum App-Icon (B—M im
+   Kreis); das B—M selbst ist bei 32px unlesbar. */
+.bm-sidenav-brand {
+  display: flex; align-items: center;
+  height: 48px; padding: 0 var(--space-3);
+  margin-bottom: var(--space-4);
+  flex: none;
+}
+.bm-sidenav-wordmark { height: 20px; width: auto; display: block; }
+.bm-sidenav-mark {
+  display: none; position: relative;
+  width: 32px; height: 32px; border-radius: var(--radius-pill);
+  background: var(--charcoal);
+}
+.bm-sidenav-mark::before {
+  content: ""; position: absolute; left: 50%; top: 50%;
+  width: 18px; height: 3px; translate: -50% -50%;
+  background: var(--off-white);
+}
+[data-sidenav="collapsed"] .bm-sidenav-brand { padding: 0; justify-content: center; }
+[data-sidenav="collapsed"] .bm-sidenav-wordmark { display: none; }
+[data-sidenav="collapsed"] .bm-sidenav-mark { display: block; }
+
+/* Gruppen: die Hauptliste scrollt bei niedrigem Fenster, mit Luft
+   innen — der letzte Eintrag klebt nie an der Kante (06 §6.6). */
+.bm-sidenav-group { display: flex; flex-direction: column; gap: var(--space-1); }
+.bm-sidenav-scroll { flex: 1; min-height: 0; overflow-y: auto; padding-bottom: var(--space-2); scrollbar-width: none; }
+.bm-sidenav-scroll::-webkit-scrollbar { display: none; }
+.bm-sidenav-divider { height: 1px; margin: var(--space-3) var(--space-3); background: rgba(28, 28, 30, 0.06); flex: none; }
+
+.bm-sidenav-item {
+  position: relative;
+  display: flex; align-items: center; gap: var(--space-3);
+  width: 100%; height: 44px;
+  padding: 0 var(--space-3);
+  border: none; border-radius: var(--radius-pill);
+  background: transparent;
+  font: 500 15px/1.4 var(--font-sans);
+  color: var(--charcoal); text-align: left; text-decoration: none;
+  white-space: nowrap; cursor: pointer;
+  transition: background var(--duration-fast) var(--ease-out),
+              transform var(--duration-fast) var(--ease-out);
+}
+@media (hover: hover) and (pointer: fine) {
+  .bm-sidenav-item:hover { background: rgba(28, 28, 30, 0.05); }
+}
+.bm-sidenav-item:active { transform: scale(0.97); }
+.bm-sidenav-item:focus-visible { outline: 1.5px solid var(--charcoal); outline-offset: 2px; }
+.bm-sidenav-item[aria-current="page"] { background: rgba(28, 28, 30, 0.06); font-weight: 600; }
+.bm-sidenav-item[aria-disabled="true"] { opacity: 0.5; cursor: not-allowed; }
+.bm-sidenav-item[aria-disabled="true"]:active { transform: none; }
+.bm-sidenav-icon { flex: none; width: 24px; height: 24px; display: flex; align-items: center; justify-content: center; }
+.bm-sidenav-icon svg { width: 22px; height: 22px; }
+.bm-sidenav-label { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.bm-sidenav-item .bm-badge { height: 20px; padding: 0 8px; font-size: 11px; flex: none; }
+
+/* Aktiver Eintrag mit Unterpunkten: die Tönung trägt der ganze Block. */
+.bm-sidenav-block { display: flex; flex-direction: column; border-radius: 22px; background: rgba(28, 28, 30, 0.06); padding-bottom: var(--space-2); }
+.bm-sidenav-block > .bm-sidenav-item[aria-current="page"] { background: transparent; }
+.bm-sidenav-sub { display: flex; flex-direction: column; gap: 2px; padding: 0 var(--space-2) 0 44px; }
+.bm-sidenav-subitem {
+  display: flex; align-items: center; gap: var(--space-2);
+  height: 36px; padding: 0 var(--space-3);
+  border: none; border-radius: var(--radius-pill); background: transparent;
+  font: 400 14px/1.5 var(--font-sans); color: var(--dark);
+  text-align: left; text-decoration: none; white-space: nowrap; cursor: pointer;
+  overflow: hidden; text-overflow: ellipsis;
+  transition: background var(--duration-fast) var(--ease-out);
+}
+@media (hover: hover) and (pointer: fine) {
+  .bm-sidenav-subitem:hover { background: rgba(28, 28, 30, 0.05); }
+}
+.bm-sidenav-subitem[aria-current="page"] { background: var(--white); color: var(--charcoal); font-weight: 500; }
+
+.bm-sidenav-user { display: flex; align-items: center; gap: var(--space-3); height: 48px; padding: 0 var(--space-2); }
+.bm-sidenav-avatar {
+  flex: none; width: 32px; height: 32px; border-radius: var(--radius-pill);
+  background: var(--surface-stone); color: var(--charcoal);
+  display: flex; align-items: center; justify-content: center;
+  font: 600 13px/1 var(--font-sans);
+}
+.bm-sidenav-user .bm-sidenav-label { font: 400 14px/1.5 var(--font-sans); color: var(--mid); }
+
+/* Eingeklappt: Labels weichen, Einträge werden 44px-Kreise mittig
+   in der Säule; Unterpunkte verschwinden. */
+[data-sidenav="collapsed"] .bm-sidenav-label,
+[data-sidenav="collapsed"] .bm-sidenav-item .bm-badge,
+[data-sidenav="collapsed"] .bm-sidenav-sub { display: none; }
+[data-sidenav="collapsed"] .bm-sidenav-item,
+[data-sidenav="collapsed"] .bm-sidenav-user { width: 44px; height: 44px; padding: 0; justify-content: center; align-self: center; }
+[data-sidenav="collapsed"] .bm-sidenav-block { background: transparent; padding: 0; align-self: center; }
+[data-sidenav="collapsed"] .bm-sidenav-block > .bm-sidenav-item[aria-current="page"] { background: rgba(28, 28, 30, 0.06); }
+[data-sidenav="collapsed"] .bm-sidenav-group { align-items: center; }
+
+/* Tooltip ohne JavaScript (statische Tools): data-label am Eintrag.
+   React-Komponenten nutzen stattdessen den Radix-Tooltip. */
+[data-sidenav="collapsed"] .bm-sidenav-item[data-label]::after {
+  content: attr(data-label);
+  position: absolute; left: calc(100% + 12px); top: 50%; translate: 0 -50%;
+  padding: 8px 12px; border-radius: var(--radius-md);
+  background: var(--charcoal); color: var(--off-white);
+  font: 400 12px/1.4 var(--font-sans); white-space: nowrap;
+  box-shadow: var(--shadow-md);
+  opacity: 0; pointer-events: none;
+  transition: opacity var(--duration-fast) var(--ease-out);
+}
+@media (hover: hover) and (pointer: fine) {
+  [data-sidenav="collapsed"] .bm-sidenav-item[data-label]:hover::after { opacity: 1; transition-delay: 300ms; }
+}
+
+/* Mobile: dieselbe Insel als Icon-Leiste unten. */
+.bm-bottomnav { display: none; }
+@media (max-width: 767px) {
+  .bm-sidenav { display: none; }
+  .bm-sidenav.bm-sidenav-static { display: flex; }
+  .bm-app-main { padding: var(--space-6) var(--space-4) calc(var(--space-24) + env(safe-area-inset-bottom)); }
+  .bm-bottomnav {
+    display: flex; align-items: center; gap: var(--space-1);
+    position: fixed; z-index: 40;
+    left: 50%; translate: -50% 0;
+    bottom: calc(var(--space-4) + env(safe-area-inset-bottom));
+    max-width: calc(100vw - var(--space-8));
+    padding: var(--space-2);
+    border-radius: var(--radius-pill);
+    overflow-x: auto; scrollbar-width: none;
+    background-image: linear-gradient(135deg, rgba(255,255,255,0.72), rgba(255,255,255,0.46));
+    -webkit-backdrop-filter: blur(24px) saturate(1.5);
+    backdrop-filter: blur(24px) saturate(1.5);
+    box-shadow:
+      inset 0 1px 0 0 rgba(255, 255, 255, 0.9),
+      inset 0 0 0 1px rgba(255, 255, 255, 0.55),
+      0 0 0 1px rgba(28, 28, 30, 0.04),
+      0 1px 2px rgba(28, 28, 30, 0.05),
+      0 6px 16px -8px rgba(28, 28, 30, 0.16);
+  }
+  .bm-bottomnav::-webkit-scrollbar { display: none; }
+  .bm-bottomnav .bm-sidenav-item { flex: none; width: 48px; height: 48px; padding: 0; justify-content: center; }
+}
+
+/* ============================================================
    Container & Eyebrow-Utility
    ============================================================ */
 .bm-container { max-width: var(--container-max); margin: 0 auto; padding: 0 var(--container-pad); }
@@ -842,13 +1061,13 @@ a:not([class]):hover, a.bm-link:hover { text-decoration: underline; text-underli
 }
 
 </style>
-<!-- Fonts per Google-Link — NUR fürs interne Entwerfen erlaubt
-     (Ausnahme Nils, 2026-07-20). Weitergabe ausschließlich als
+<!-- Fonts per Google-Link — NUR fürs interne Entwerfen erlaubt. Weitergabe ausschließlich als
      PDF über das Quality-Gate, nie diese HTML. -->
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,300,0,0" />
 
 <style>
   /* ----------------------------------------------------------
@@ -858,7 +1077,7 @@ a:not([class]):hover, a.bm-link:hover { text-decoration: underline; text-underli
      ---------------------------------------------------------- */
   /* Cover-Kopf: Logo-Brücke nur für Kundendecks — interne Decks
      setzen .cover-head-intern auf den Kopf-Container, dann bleibt
-     allein die Wortmarke (Nils, 2026-07-22). */
+     allein die Wortmarke. */
   .cover-head-intern .cover-bridge,
   .cover-head-intern .cover-client { display: none; }
 
@@ -997,8 +1216,7 @@ a:not([class]):hover, a.bm-link:hover { text-decoration: underline; text-underli
   /* ---------- PATTERN: Principle-Zeile ----------
      Werte/Prinzipien/Aspekte mit Icon: Hairline oben, Titel LINKS,
      Icon rechtsbündig auf derselben Zeile, Copy darunter
-     (Nils, 2026-07-23 — ersetzt die frühere Website-Anordnung
-     Icon links/Titel rechts, Referenz karriere-01-principle-zeilen.png). */
+     (Referenz karriere-01-principle-zeilen.png). */
   .principle-grid {
     display: grid; grid-template-columns: 1fr 1fr;
     column-gap: var(--space-16); row-gap: var(--space-12);
@@ -1049,7 +1267,7 @@ a:not([class]):hover, a.bm-link:hover { text-decoration: underline; text-underli
   /* Agenda: Hairline-Zeilen, Inter-Ziffern (Mono existiert nicht
      mehr). Zeilen gleich hoch (min-height 96px) und vertikal
      zentriert — bei parallelen Spalten laufen die Hairlines so
-     konstant über beide Spalten (Nils, 2026-07-23). */
+     konstant über beide Spalten. */
   .agenda-grid {
     display: grid; grid-template-columns: 1fr 1fr;
     column-gap: var(--space-16); row-gap: 0;
@@ -1061,7 +1279,7 @@ a:not([class]):hover, a.bm-link:hover { text-decoration: underline; text-underli
   /* table-layout: fixed — Spalten folgen exakt den th-Breiten und
      stehen auf jeder Seite identisch. Das Auto-Layout des Browsers
      verteilt Spalten pro Slide nach Inhalt: Serien-Tabellen
-     springen dann beim Blättern (Nils, 2026-07-24). EINE th-Breite
+     springen dann beim Blättern. EINE th-Breite
      offen lassen (Rest-Spalte); Breiten am breitesten Inhalt der
      ganzen Serie bemessen. */
   .deck-table { width: 100%; border-collapse: collapse; table-layout: fixed; }
@@ -1144,17 +1362,16 @@ a:not([class]):hover, a.bm-link:hover { text-decoration: underline; text-underli
       <!-- Kopf: Logo-Brücke (Wortmarke, Linie, Kundenlogo) — nur für
            Kundendecks. Interne Decks: diesem Container zusätzlich
            class="cover-head-intern" geben, dann bleibt allein die
-           Wortmarke (Nils, 2026-07-22). -->
+           Wortmarke. -->
       <div class="cover-head" style="display: flex; align-items: center; width: 100%;">
         <img class="wordmark" src="data:," data-wm="w" alt="Bridgemaker" style="flex-shrink: 0;" />
         <!-- Die Linie startet bei left -47.72px und überdeckt den
              Strich der Wortmarke deckungsgleich, sonst zeigt das
-             weicher gerenderte SVG eine Stufe (Nils, 2026-10-30).
+             weicher gerenderte SVG eine Stufe.
              Brücken-Container fest 24px hoch und zentriert wie die
              Wortmarke — NIE align-self: stretch: ein Kundenlogo
              über 24px streckt den Container sonst mit und hebt die
-             Linie vom Wortmarken-Strich ab (Nils, 2026-07-24;
-             deck-lint prüft Naht und Höhe). -->
+             Linie vom Wortmarken-Strich ab (deck-lint prüft Naht und Höhe). -->
         <div class="cover-bridge" style="flex: 1; align-self: center; height: 24px; position: relative;">
           <svg aria-hidden="true" style="position: absolute; left: -47.72px; top: 0; width: calc(100% + 47.72px); height: 24px; overflow: visible;"><rect x="0" y="10.96" width="100%" height="2.58" fill="#fff" /></svg>
         </div>
@@ -1606,7 +1823,7 @@ a:not([class]):hover, a.bm-link:hover { text-decoration: underline; text-underli
        Haarlinie) trennt sie vom Off-White-Grund. Karten aber nur,
        wenn die Punkte eine Bühne verdienen — ruhige zählbare
        Punkte (offene Fragen, Klärungen) laufen als nummerierte
-       Hairline-Zeilen in Agenda-Anatomie (Nils, 2026-07-23).
+       Hairline-Zeilen in Agenda-Anatomie.
        ======================================================== -->
   <section class="dslide" data-label="Nummerierte Objekt-Karten">
     <header class="slide-head"><span class="type-eyebrow">01 / Kapitel</span></header>
@@ -1648,7 +1865,7 @@ a:not([class]):hover, a.bm-link:hover { text-decoration: underline; text-underli
        Offene Hairline-Zeilen, kein Rahmen, keine Zebra-Streifen.
        Zielwerte in Deep-Plum (Werte-Spalte statt Chips).
        Max. 8 Zeilen pro Slide — sonst auf zwei Slides teilen.
-       SERIE über mehrere Slides (Nils, 2026-07-24): EINE
+       SERIE über mehrere Slides: EINE
        konstante, einzeilige Headline auf jeder Seite der Serie
        (kein „Fortsetzung"-Wechsel), identische th-Breiten auf
        allen Seiten (bemessen am breitesten Inhalt der Serie)
@@ -1745,8 +1962,7 @@ a:not([class]):hover, a.bm-link:hover { text-decoration: underline; text-underli
        Dunkle Stimmen-Fläche bg-stimme-teal (statisch) — Teal,
        damit die Stimme des Kunden ihre eigene Farbwelt hat und
        nicht dieselbe Purple-Geschichte erzählt wie der
-       Schluss-CTA (Beschluss Nils, 2026-07-24; vorher
-       bg-stimme-plum). Großes kursives Zitat, Attribution im
+       Schluss-CTA. Großes kursives Zitat, Attribution im
        Eyebrow-Stil. Ein Zitat pro Slide.
        Wie Cover und Schluss: KEINE Kopf- und Fußzeile.
        ======================================================== -->
